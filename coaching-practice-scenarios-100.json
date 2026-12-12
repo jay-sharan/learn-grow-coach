@@ -1,0 +1,3440 @@
+{
+  "title": "Coaching practice scenarios",
+  "themes": [
+    {
+      "theme": "Relationships and connection",
+      "scenarios": [
+        {
+          "id": "s01",
+          "title": "Friendship and rest",
+          "scenario": "I’ve been spending most weekends at home lately. I tell myself I need the rest, and sometimes I do, but then I see my friends spending time together and wish I’d joined them. Making plans feels like a lot of effort, and another weekend passes.",
+          "questions": [
+            {
+              "id": "s01-q1",
+              "type": "open_ended",
+              "question": "How have your weekends been feeling for you lately?"
+            },
+            {
+              "id": "s01-q2",
+              "type": "open_ended",
+              "question": "What do you miss most about spending time with your friends?"
+            },
+            {
+              "id": "s01-q3",
+              "type": "open_ended",
+              "question": "What would a good balance between rest and connection look like for you?"
+            },
+            {
+              "id": "s01-q4",
+              "type": "summary_and_question",
+              "question": "What feels most important about that tension?",
+              "summary": "You want time to recharge, and you also miss being with your friends."
+            },
+            {
+              "id": "s01-q5",
+              "type": "summary_and_question",
+              "question": "How would you like to approach next weekend?",
+              "summary": "Making plans feels difficult, and staying home sometimes leaves you feeling lonely."
+            }
+          ]
+        },
+        {
+          "id": "s02",
+          "title": "Family expectations",
+          "scenario": "My family expects me to visit every weekend. I love spending time with them, but I’m starting to feel like I don’t have much time for myself. When I think about saying no, I worry they’ll feel hurt or think I don’t care.",
+          "questions": [
+            {
+              "id": "s02-q1",
+              "type": "open_ended",
+              "question": "What does spending time with your family mean to you?"
+            },
+            {
+              "id": "s02-q2",
+              "type": "open_ended",
+              "question": "How are the weekend visits affecting the rest of your life?"
+            },
+            {
+              "id": "s02-q3",
+              "type": "open_ended",
+              "question": "What would you like your family to understand about your needs?"
+            },
+            {
+              "id": "s02-q4",
+              "type": "summary_and_question",
+              "question": "How would you like to make space for both?",
+              "summary": "You care about your family and also want some time to yourself."
+            },
+            {
+              "id": "s02-q5",
+              "type": "summary_and_question",
+              "question": "What feels possible to communicate honestly?",
+              "summary": "Saying no feels difficult because you’re concerned about how they might feel."
+            }
+          ]
+        },
+        {
+          "id": "s03",
+          "title": "Romantic relationship",
+          "scenario": "My partner and I seem to keep having the same disagreement about household responsibilities. We talk about it, things improve for a few days, and then we’re back where we started. I’m getting frustrated, but I don’t want every conversation to turn into an argument.",
+          "questions": [
+            {
+              "id": "s03-q1",
+              "type": "open_ended",
+              "question": "What feels most frustrating about this pattern?"
+            },
+            {
+              "id": "s03-q2",
+              "type": "open_ended",
+              "question": "How do you usually approach the conversation together?"
+            },
+            {
+              "id": "s03-q3",
+              "type": "open_ended",
+              "question": "What would feeling supported at home look like for you?"
+            },
+            {
+              "id": "s03-q4",
+              "type": "summary_and_question",
+              "question": "What do you think gets in the way?",
+              "summary": "You’ve both discussed the issue, but the changes haven’t lasted."
+            },
+            {
+              "id": "s03-q5",
+              "type": "summary_and_question",
+              "question": "How would you like the next conversation to feel?",
+              "summary": "You want to address the imbalance without fighting."
+            }
+          ]
+        },
+        {
+          "id": "s04",
+          "title": "Social confidence",
+          "scenario": "I’ve been invited to a gathering where I only know one person. Part of me wants to go because I’d like to meet new people, but I’m already imagining awkward conversations. I keep thinking I might just cancel and stay home.",
+          "questions": [
+            {
+              "id": "s04-q1",
+              "type": "open_ended",
+              "question": "What appeals to you about going to the gathering?"
+            },
+            {
+              "id": "s04-q2",
+              "type": "open_ended",
+              "question": "How do you usually feel in situations where you don’t know many people?"
+            },
+            {
+              "id": "s04-q3",
+              "type": "open_ended",
+              "question": "What might help you feel more comfortable if you decide to go?"
+            },
+            {
+              "id": "s04-q4",
+              "type": "summary_and_question",
+              "question": "How would you like to respond to both feelings?",
+              "summary": "You’re interested in meeting people, and you’re also worried about feeling awkward."
+            },
+            {
+              "id": "s04-q5",
+              "type": "summary_and_question",
+              "question": "What matters most in your decision?",
+              "summary": "Staying home feels like an option, while going might offer the connection you want."
+            }
+          ]
+        },
+        {
+          "id": "s05",
+          "title": "Parenting",
+          "scenario": "My teenager has become much quieter at home, and I’m not sure how to connect with them anymore. When I ask about their day, I usually get a short answer. I want them to know I’m there without making them feel pressured.",
+          "questions": [
+            {
+              "id": "s05-q1",
+              "type": "open_ended",
+              "question": "What have your interactions with your teenager been like recently?"
+            },
+            {
+              "id": "s05-q2",
+              "type": "open_ended",
+              "question": "How do you hope they experience your support?"
+            },
+            {
+              "id": "s05-q3",
+              "type": "open_ended",
+              "question": "When have you felt connected to them in the past?"
+            },
+            {
+              "id": "s05-q4",
+              "type": "summary_and_question",
+              "question": "How might you make room for both?",
+              "summary": "You miss feeling close to your teenager and want to respect their space."
+            },
+            {
+              "id": "s05-q5",
+              "type": "summary_and_question",
+              "question": "What other ways of connecting might you be curious to try?",
+              "summary": "Your questions haven’t led to the conversations you hoped for."
+            }
+          ]
+        },
+        {
+          "id": "s06",
+          "title": "Boundaries",
+          "scenario": "A friend often calls me late at night when they’re upset. I care about them and want to be there, but the calls sometimes go on for hours and I’m exhausted the next day. I’m afraid that setting a limit will make them feel abandoned.",
+          "questions": [
+            {
+              "id": "s06-q1",
+              "type": "open_ended",
+              "question": "What do you value about being there for your friend?"
+            },
+            {
+              "id": "s06-q2",
+              "type": "open_ended",
+              "question": "How are these late-night calls affecting you?"
+            },
+            {
+              "id": "s06-q3",
+              "type": "open_ended",
+              "question": "What kind of support feels sustainable for you?"
+            },
+            {
+              "id": "s06-q4",
+              "type": "summary_and_question",
+              "question": "What would a healthier balance look like?",
+              "summary": "You want to support your friend, and the current pattern is leaving you exhausted."
+            },
+            {
+              "id": "s06-q5",
+              "type": "summary_and_question",
+              "question": "How might you express both your care and your needs?",
+              "summary": "You’re concerned that a limit could feel like abandonment to them."
+            }
+          ]
+        },
+        {
+          "id": "s21",
+          "title": "A distant friendship",
+          "scenario": "My friend and I used to talk every week, but lately I’m always the one reaching out. I miss how close we were, although I don’t want to pressure them.",
+          "questions": [
+            {
+              "id": "s21-q1",
+              "type": "open_ended",
+              "question": "What do you miss most about your friendship?"
+            },
+            {
+              "id": "s21-q2",
+              "type": "open_ended",
+              "question": "How have you experienced being the one who reaches out?"
+            },
+            {
+              "id": "s21-q3",
+              "type": "open_ended",
+              "question": "What would you like your friend to understand?"
+            },
+            {
+              "id": "s21-q4",
+              "type": "summary_and_question",
+              "question": "What feels important about reconnecting?",
+              "summary": "You miss the closeness you once shared and don’t want your friend to feel pressured."
+            },
+            {
+              "id": "s21-q5",
+              "type": "summary_and_question",
+              "question": "How would you like to approach that pattern?",
+              "summary": "You’ve been initiating most of your conversations lately."
+            }
+          ]
+        },
+        {
+          "id": "s22",
+          "title": "Making a new friend",
+          "scenario": "I met someone at a class and enjoy talking to them. I’d like to become friends, but asking them to meet outside class feels a little awkward.",
+          "questions": [
+            {
+              "id": "s22-q1",
+              "type": "open_ended",
+              "question": "What do you enjoy about your conversations?"
+            },
+            {
+              "id": "s22-q2",
+              "type": "open_ended",
+              "question": "How do you usually feel when you initiate a friendship?"
+            },
+            {
+              "id": "s22-q3",
+              "type": "open_ended",
+              "question": "What kind of connection would you like to build?"
+            },
+            {
+              "id": "s22-q4",
+              "type": "summary_and_question",
+              "question": "What would feel natural to you?",
+              "summary": "You enjoy this person’s company and feel unsure about reaching out."
+            },
+            {
+              "id": "s22-q5",
+              "type": "summary_and_question",
+              "question": "How might you take a small step?",
+              "summary": "You’re interested in meeting outside class but worry it might feel awkward."
+            }
+          ]
+        },
+        {
+          "id": "s23",
+          "title": "A forgotten celebration",
+          "scenario": "My friend forgot my birthday. I know they’ve had a difficult month, but I still feel disappointed. I keep telling myself it shouldn’t bother me.",
+          "questions": [
+            {
+              "id": "s23-q1",
+              "type": "open_ended",
+              "question": "What did you hope your friend would remember or do?"
+            },
+            {
+              "id": "s23-q2",
+              "type": "open_ended",
+              "question": "How are you making sense of your disappointment?"
+            },
+            {
+              "id": "s23-q3",
+              "type": "open_ended",
+              "question": "What would you like to do with these feelings?"
+            },
+            {
+              "id": "s23-q4",
+              "type": "summary_and_question",
+              "question": "What would it mean to make room for both?",
+              "summary": "You understand your friend has had a difficult month, and you still feel hurt."
+            },
+            {
+              "id": "s23-q5",
+              "type": "summary_and_question",
+              "question": "How would you speak to yourself about this more kindly?",
+              "summary": "You’ve been telling yourself you shouldn’t be bothered."
+            }
+          ]
+        },
+        {
+          "id": "s24",
+          "title": "Different ways to connect",
+          "scenario": "My partner likes to talk through things immediately, while I need time to think. We both end up frustrated, even when we’re trying to solve the same problem.",
+          "questions": [
+            {
+              "id": "s24-q1",
+              "type": "open_ended",
+              "question": "What happens for you when a conversation starts immediately?"
+            },
+            {
+              "id": "s24-q2",
+              "type": "open_ended",
+              "question": "How does your partner’s approach differ from yours?"
+            },
+            {
+              "id": "s24-q3",
+              "type": "open_ended",
+              "question": "What might help you both feel heard?"
+            },
+            {
+              "id": "s24-q4",
+              "type": "summary_and_question",
+              "question": "How might you accommodate both needs?",
+              "summary": "You and your partner want to resolve things but need different amounts of time."
+            },
+            {
+              "id": "s24-q5",
+              "type": "summary_and_question",
+              "question": "What would a better conversation look like?",
+              "summary": "The conversations leave you both frustrated despite your shared intention."
+            }
+          ]
+        },
+        {
+          "id": "s25",
+          "title": "Sharing good news",
+          "scenario": "I received some good news and wanted to tell my family, but their reaction felt underwhelming. I’m surprised by how disappointed I feel about it.",
+          "questions": [
+            {
+              "id": "s25-q1",
+              "type": "open_ended",
+              "question": "What did sharing the news mean to you?"
+            },
+            {
+              "id": "s25-q2",
+              "type": "open_ended",
+              "question": "How did you hope your family would respond?"
+            },
+            {
+              "id": "s25-q3",
+              "type": "open_ended",
+              "question": "What would help you celebrate this moment?"
+            },
+            {
+              "id": "s25-q4",
+              "type": "summary_and_question",
+              "question": "What was missing for you?",
+              "summary": "You wanted to share something joyful, and the response felt smaller than you hoped."
+            },
+            {
+              "id": "s25-q5",
+              "type": "summary_and_question",
+              "question": "How would you like to care for that feeling?",
+              "summary": "Your family’s reaction has left you feeling disappointed."
+            }
+          ]
+        },
+        {
+          "id": "s26",
+          "title": "An uneven friendship",
+          "scenario": "A friend often asks me for help, and I usually say yes. Lately I’ve noticed I hesitate to ask them for anything in return, and I’m wondering why.",
+          "questions": [
+            {
+              "id": "s26-q1",
+              "type": "open_ended",
+              "question": "What do you appreciate about helping your friend?"
+            },
+            {
+              "id": "s26-q2",
+              "type": "open_ended",
+              "question": "How do you feel when you consider asking for help?"
+            },
+            {
+              "id": "s26-q3",
+              "type": "open_ended",
+              "question": "What would a more balanced friendship look like?"
+            },
+            {
+              "id": "s26-q4",
+              "type": "summary_and_question",
+              "question": "What do you notice about that difference?",
+              "summary": "You readily help your friend but hesitate to ask for support yourself."
+            },
+            {
+              "id": "s26-q5",
+              "type": "summary_and_question",
+              "question": "What would you like to explore with your friend?",
+              "summary": "You’re beginning to question the balance in this friendship."
+            }
+          ]
+        },
+        {
+          "id": "s27",
+          "title": "An awkward apology",
+          "scenario": "I snapped at my sister during a conversation, and I regret it. I want to apologize, but I’m still upset about what she said before I reacted.",
+          "questions": [
+            {
+              "id": "s27-q1",
+              "type": "open_ended",
+              "question": "What do you regret about your response?"
+            },
+            {
+              "id": "s27-q2",
+              "type": "open_ended",
+              "question": "How are you feeling about what your sister said?"
+            },
+            {
+              "id": "s27-q3",
+              "type": "open_ended",
+              "question": "What would you hope an apology could make possible?"
+            },
+            {
+              "id": "s27-q4",
+              "type": "summary_and_question",
+              "question": "How would you like to acknowledge both?",
+              "summary": "You regret snapping while still feeling hurt by the conversation."
+            },
+            {
+              "id": "s27-q5",
+              "type": "summary_and_question",
+              "question": "What feels honest to say?",
+              "summary": "You want to apologize but haven’t found the words yet."
+            }
+          ]
+        },
+        {
+          "id": "s28",
+          "title": "Different social needs",
+          "scenario": "My partner loves making plans with other people, and I need more quiet time. I don’t want to stop them from going out, but I sometimes feel guilty staying home.",
+          "questions": [
+            {
+              "id": "s28-q1",
+              "type": "open_ended",
+              "question": "What do you enjoy about quiet time?"
+            },
+            {
+              "id": "s28-q2",
+              "type": "open_ended",
+              "question": "How do you and your partner currently make social plans?"
+            },
+            {
+              "id": "s28-q3",
+              "type": "open_ended",
+              "question": "What would feel fair to both of you?"
+            },
+            {
+              "id": "s28-q4",
+              "type": "summary_and_question",
+              "question": "How could you make room for both preferences?",
+              "summary": "You need more quiet time while your partner enjoys a fuller social calendar."
+            },
+            {
+              "id": "s28-q5",
+              "type": "summary_and_question",
+              "question": "What is that guilt asking you to consider?",
+              "summary": "You feel guilty when you choose to stay home."
+            }
+          ]
+        },
+        {
+          "id": "s29",
+          "title": "Reconnecting after conflict",
+          "scenario": "I haven’t spoken to an old friend since we argued last year. I miss them and sometimes think about sending a message, but I’m nervous about reopening the disagreement.",
+          "questions": [
+            {
+              "id": "s29-q1",
+              "type": "open_ended",
+              "question": "What do you miss about your friendship?"
+            },
+            {
+              "id": "s29-q2",
+              "type": "open_ended",
+              "question": "How has your perspective on the disagreement changed?"
+            },
+            {
+              "id": "s29-q3",
+              "type": "open_ended",
+              "question": "What would you hope for from reaching out?"
+            },
+            {
+              "id": "s29-q4",
+              "type": "summary_and_question",
+              "question": "What would make reaching out feel manageable?",
+              "summary": "You miss your friend but worry that contact could bring the conflict back."
+            },
+            {
+              "id": "s29-q5",
+              "type": "summary_and_question",
+              "question": "What would you want that first message to express?",
+              "summary": "You’re considering a message after a long silence."
+            }
+          ]
+        },
+        {
+          "id": "s30",
+          "title": "Asking for help",
+          "scenario": "I’ve been struggling with a personal problem, but I keep telling everyone I’m fine. I don’t want to burden anyone, even though handling it alone is getting tiring.",
+          "questions": [
+            {
+              "id": "s30-q1",
+              "type": "open_ended",
+              "question": "What makes it hard to tell someone how you’re doing?"
+            },
+            {
+              "id": "s30-q2",
+              "type": "open_ended",
+              "question": "How has handling this alone affected you?"
+            },
+            {
+              "id": "s30-q3",
+              "type": "open_ended",
+              "question": "Who might feel safe to talk to?"
+            },
+            {
+              "id": "s30-q4",
+              "type": "summary_and_question",
+              "question": "What support would actually feel helpful?",
+              "summary": "You’re carrying something difficult and trying not to burden others."
+            },
+            {
+              "id": "s30-q5",
+              "type": "summary_and_question",
+              "question": "What might you want someone to know?",
+              "summary": "Saying you’re fine has kept the problem private, but it has also felt tiring."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "Well-being and daily life",
+      "scenarios": [
+        {
+          "id": "s07",
+          "title": "Health and movement",
+          "scenario": "I used to enjoy going for walks, but I’ve stopped making time for them. I keep telling myself I should start again, and then I feel guilty when I don’t. I’m not sure whether I actually miss walking or just feel like I should exercise.",
+          "questions": [
+            {
+              "id": "s07-q1",
+              "type": "open_ended",
+              "question": "What did you enjoy about walking when it was part of your routine?"
+            },
+            {
+              "id": "s07-q2",
+              "type": "open_ended",
+              "question": "How does guilt affect your motivation to move?"
+            },
+            {
+              "id": "s07-q3",
+              "type": "open_ended",
+              "question": "What kind of movement would feel enjoyable to you now?"
+            },
+            {
+              "id": "s07-q4",
+              "type": "summary_and_question",
+              "question": "How could you explore that difference?",
+              "summary": "You’re unsure whether walking is something you want or something you feel you should do."
+            },
+            {
+              "id": "s07-q5",
+              "type": "summary_and_question",
+              "question": "What would a kinder approach to movement look like?",
+              "summary": "You’ve been feeling guilty about not exercising."
+            }
+          ]
+        },
+        {
+          "id": "s08",
+          "title": "Time and priorities",
+          "scenario": "My days feel full from morning to night, but I rarely feel like I’ve done the things that matter most to me. I say yes to a lot of small requests, and by the end of the day I have no energy left for my own plans.",
+          "questions": [
+            {
+              "id": "s08-q1",
+              "type": "open_ended",
+              "question": "What are the things that matter most to you right now?"
+            },
+            {
+              "id": "s08-q2",
+              "type": "open_ended",
+              "question": "How do you decide which requests to say yes to?"
+            },
+            {
+              "id": "s08-q3",
+              "type": "open_ended",
+              "question": "What would you like to protect more time or energy for?"
+            },
+            {
+              "id": "s08-q4",
+              "type": "summary_and_question",
+              "question": "How does that affect you?",
+              "summary": "A lot of small requests are filling your day, leaving little energy for your own priorities."
+            },
+            {
+              "id": "s08-q5",
+              "type": "summary_and_question",
+              "question": "What change would feel useful to explore?",
+              "summary": "You’re busy throughout the day but want more time for meaningful things."
+            }
+          ]
+        },
+        {
+          "id": "s09",
+          "title": "Digital habits",
+          "scenario": "I often pick up my phone for a few minutes and then realize an hour has passed. I don’t even enjoy most of what I’m looking at. I’ve tried setting limits, but I tend to ignore them when I’m tired or bored.",
+          "questions": [
+            {
+              "id": "s09-q1",
+              "type": "open_ended",
+              "question": "What do you notice just before you reach for your phone?"
+            },
+            {
+              "id": "s09-q2",
+              "type": "open_ended",
+              "question": "How do you feel after spending that time scrolling?"
+            },
+            {
+              "id": "s09-q3",
+              "type": "open_ended",
+              "question": "What would you like that time to make room for instead?"
+            },
+            {
+              "id": "s09-q4",
+              "type": "summary_and_question",
+              "question": "What do you make of that?",
+              "summary": "Your phone gives you something to do when you’re tired or bored, but the time spent doesn’t feel enjoyable."
+            },
+            {
+              "id": "s09-q5",
+              "type": "summary_and_question",
+              "question": "What might support you differently in those moments?",
+              "summary": "You’ve tried limits, and they’re hard to follow in certain moments."
+            }
+          ]
+        },
+        {
+          "id": "s31",
+          "title": "A restless evening",
+          "scenario": "I finish work feeling tired, but when I finally sit down, I feel restless. I move between my phone, television, and chores without really enjoying any of them.",
+          "questions": [
+            {
+              "id": "s31-q1",
+              "type": "open_ended",
+              "question": "What does rest feel like for you at the moment?"
+            },
+            {
+              "id": "s31-q2",
+              "type": "open_ended",
+              "question": "How do you notice the restlessness in the evening?"
+            },
+            {
+              "id": "s31-q3",
+              "type": "open_ended",
+              "question": "What would a satisfying evening look like?"
+            },
+            {
+              "id": "s31-q4",
+              "type": "summary_and_question",
+              "question": "What might help you transition into your evening?",
+              "summary": "You’re tired at the end of the day, yet settling into rest feels difficult."
+            },
+            {
+              "id": "s31-q5",
+              "type": "summary_and_question",
+              "question": "What are you looking for in those moments?",
+              "summary": "You move between activities without feeling much enjoyment."
+            }
+          ]
+        },
+        {
+          "id": "s32",
+          "title": "A morning routine",
+          "scenario": "I keep trying to follow a perfect morning routine, but I abandon it after a few days. Then I feel like I’ve failed before the day has even started.",
+          "questions": [
+            {
+              "id": "s32-q1",
+              "type": "open_ended",
+              "question": "What do you want your mornings to provide?"
+            },
+            {
+              "id": "s32-q2",
+              "type": "open_ended",
+              "question": "How does the idea of a perfect routine affect you?"
+            },
+            {
+              "id": "s32-q3",
+              "type": "open_ended",
+              "question": "What parts of your morning already work well?"
+            },
+            {
+              "id": "s32-q4",
+              "type": "summary_and_question",
+              "question": "What could a simpler morning include?",
+              "summary": "You want a helpful start to the day, but the routine feels hard to sustain."
+            },
+            {
+              "id": "s32-q5",
+              "type": "summary_and_question",
+              "question": "How would you like to respond on those days?",
+              "summary": "When the routine slips, you judge yourself harshly."
+            }
+          ]
+        },
+        {
+          "id": "s33",
+          "title": "Cooking for one",
+          "scenario": "I want to cook more often, but making a meal just for myself feels like too much effort. I end up ordering food and then feel frustrated about spending money.",
+          "questions": [
+            {
+              "id": "s33-q1",
+              "type": "open_ended",
+              "question": "What would you enjoy about cooking more often?"
+            },
+            {
+              "id": "s33-q2",
+              "type": "open_ended",
+              "question": "How does cooking for yourself feel different from cooking for others?"
+            },
+            {
+              "id": "s33-q3",
+              "type": "open_ended",
+              "question": "What would make a meal feel easier to prepare?"
+            },
+            {
+              "id": "s33-q4",
+              "type": "summary_and_question",
+              "question": "What might make that effort worthwhile?",
+              "summary": "You want more home-cooked meals, while the effort of cooking for one feels high."
+            },
+            {
+              "id": "s33-q5",
+              "type": "summary_and_question",
+              "question": "What balance would feel comfortable?",
+              "summary": "Ordering food is convenient, but the spending bothers you afterward."
+            }
+          ]
+        },
+        {
+          "id": "s34",
+          "title": "Sleep and unfinished tasks",
+          "scenario": "At bedtime I remember everything I didn’t finish, and my mind starts racing. I know I need sleep, but I keep thinking I should do a little more first.",
+          "questions": [
+            {
+              "id": "s34-q1",
+              "type": "open_ended",
+              "question": "What thoughts tend to appear when you go to bed?"
+            },
+            {
+              "id": "s34-q2",
+              "type": "open_ended",
+              "question": "How do unfinished tasks affect your ability to rest?"
+            },
+            {
+              "id": "s34-q3",
+              "type": "open_ended",
+              "question": "What would help you feel ready to end the day?"
+            },
+            {
+              "id": "s34-q4",
+              "type": "summary_and_question",
+              "question": "What do those thoughts need from you?",
+              "summary": "Unfinished tasks seem to become louder when you’re trying to sleep."
+            },
+            {
+              "id": "s34-q5",
+              "type": "summary_and_question",
+              "question": "How might you give each its place?",
+              "summary": "You value rest and also feel pulled to keep working."
+            }
+          ]
+        },
+        {
+          "id": "s35",
+          "title": "Feeling low on energy",
+          "scenario": "I’ve felt low on energy for a while, and even small plans can seem overwhelming. I’m not sure what’s contributing to it, and I don’t know where to start.",
+          "questions": [
+            {
+              "id": "s35-q1",
+              "type": "open_ended",
+              "question": "How has your energy been affecting your days?"
+            },
+            {
+              "id": "s35-q2",
+              "type": "open_ended",
+              "question": "What have you noticed about when you feel better or worse?"
+            },
+            {
+              "id": "s35-q3",
+              "type": "open_ended",
+              "question": "What kind of support might be useful as you explore this?"
+            },
+            {
+              "id": "s35-q4",
+              "type": "summary_and_question",
+              "question": "What feels most important to pay attention to?",
+              "summary": "Low energy is making even small plans feel difficult."
+            },
+            {
+              "id": "s35-q5",
+              "type": "summary_and_question",
+              "question": "How would you like to begin understanding it?",
+              "summary": "You’re unsure what is contributing to how you feel."
+            }
+          ]
+        },
+        {
+          "id": "s36",
+          "title": "A crowded calendar",
+          "scenario": "I keep filling my days off with appointments and errands. By Sunday night, I feel like I haven’t had a break, but I also don’t know when else to get things done.",
+          "questions": [
+            {
+              "id": "s36-q1",
+              "type": "open_ended",
+              "question": "What do you want your days off to feel like?"
+            },
+            {
+              "id": "s36-q2",
+              "type": "open_ended",
+              "question": "How do you choose what gets scheduled into them?"
+            },
+            {
+              "id": "s36-q3",
+              "type": "open_ended",
+              "question": "Which errands feel most important to complete?"
+            },
+            {
+              "id": "s36-q4",
+              "type": "summary_and_question",
+              "question": "What balance are you looking for?",
+              "summary": "Your days off are full of useful tasks, yet they don’t feel restful."
+            },
+            {
+              "id": "s36-q5",
+              "type": "summary_and_question",
+              "question": "What possibilities would you like to consider?",
+              "summary": "You’re unsure where else the errands could fit."
+            }
+          ]
+        },
+        {
+          "id": "s37",
+          "title": "A neglected hobby",
+          "scenario": "I bought a guitar because I thought learning would be fun. It’s been sitting in the corner for months, and every time I see it I feel a little guilty.",
+          "questions": [
+            {
+              "id": "s37-q1",
+              "type": "open_ended",
+              "question": "What interested you about playing guitar?"
+            },
+            {
+              "id": "s37-q2",
+              "type": "open_ended",
+              "question": "How does seeing it in the corner affect you?"
+            },
+            {
+              "id": "s37-q3",
+              "type": "open_ended",
+              "question": "What would make learning feel enjoyable rather than obligatory?"
+            },
+            {
+              "id": "s37-q4",
+              "type": "summary_and_question",
+              "question": "What do you want your relationship with it to be?",
+              "summary": "The guitar represents an interest you were excited about, but now it brings guilt."
+            },
+            {
+              "id": "s37-q5",
+              "type": "summary_and_question",
+              "question": "How might you approach it without pressure?",
+              "summary": "You haven’t played for months and are unsure what to do next."
+            }
+          ]
+        },
+        {
+          "id": "s38",
+          "title": "Eating with attention",
+          "scenario": "I often eat lunch at my desk while answering messages. I barely notice the meal, and later I wonder why the day felt so rushed.",
+          "questions": [
+            {
+              "id": "s38-q1",
+              "type": "open_ended",
+              "question": "What is lunchtime usually like for you?"
+            },
+            {
+              "id": "s38-q2",
+              "type": "open_ended",
+              "question": "How does working through lunch affect the rest of your afternoon?"
+            },
+            {
+              "id": "s38-q3",
+              "type": "open_ended",
+              "question": "What would you enjoy about taking a proper break?"
+            },
+            {
+              "id": "s38-q4",
+              "type": "summary_and_question",
+              "question": "What would you like that time to offer?",
+              "summary": "Lunch has become part of your work rather than a pause in the day."
+            },
+            {
+              "id": "s38-q5",
+              "type": "summary_and_question",
+              "question": "What small change might you want to try?",
+              "summary": "You notice the day feels rushed when you eat while working."
+            }
+          ]
+        },
+        {
+          "id": "s39",
+          "title": "Comparing lifestyles",
+          "scenario": "I look at people online who seem to have calm, organized lives, and mine feels messy by comparison. I know I’m only seeing a small part of their day, but it still affects me.",
+          "questions": [
+            {
+              "id": "s39-q1",
+              "type": "open_ended",
+              "question": "What happens when you see those posts?"
+            },
+            {
+              "id": "s39-q2",
+              "type": "open_ended",
+              "question": "How do you define a life that feels right for you?"
+            },
+            {
+              "id": "s39-q3",
+              "type": "open_ended",
+              "question": "What would you like to notice more about your own life?"
+            },
+            {
+              "id": "s39-q4",
+              "type": "summary_and_question",
+              "question": "What feels most difficult about that?",
+              "summary": "You know the posts show only part of the picture, yet comparison still affects you."
+            },
+            {
+              "id": "s39-q5",
+              "type": "summary_and_question",
+              "question": "How would you describe your life using your own standards?",
+              "summary": "Other people’s routines make your own life seem messy."
+            }
+          ]
+        },
+        {
+          "id": "s40",
+          "title": "Making space for play",
+          "scenario": "Most of what I do has a purpose or a goal. I miss doing things just because they’re fun, but I can’t remember what I used to enjoy.",
+          "questions": [
+            {
+              "id": "s40-q1",
+              "type": "open_ended",
+              "question": "What does fun mean to you now?"
+            },
+            {
+              "id": "s40-q2",
+              "type": "open_ended",
+              "question": "When do you remember feeling playful or curious?"
+            },
+            {
+              "id": "s40-q3",
+              "type": "open_ended",
+              "question": "What might you like to explore without a goal?"
+            },
+            {
+              "id": "s40-q4",
+              "type": "summary_and_question",
+              "question": "What would make room for that feeling?",
+              "summary": "Your days have become focused on purpose and achievement, and you miss play."
+            },
+            {
+              "id": "s40-q5",
+              "type": "summary_and_question",
+              "question": "How might you experiment gently?",
+              "summary": "You’re unsure which activities would feel enjoyable now."
+            }
+          ]
+        },
+        {
+          "id": "s91",
+          "title": "Taking a real break",
+          "scenario": "I’ve taken a few days off, but I keep checking messages and thinking about what I’m missing. I wanted a break, yet I don’t feel like I’ve actually had one.",
+          "questions": [
+            {
+              "id": "s91-q1",
+              "type": "open_ended",
+              "question": "What did you hope the time off would give you?"
+            },
+            {
+              "id": "s91-q2",
+              "type": "open_ended",
+              "question": "What draws you back to your messages?"
+            },
+            {
+              "id": "s91-q3",
+              "type": "open_ended",
+              "question": "What would help the remaining time feel restorative?"
+            },
+            {
+              "id": "s91-q4",
+              "type": "summary_and_question",
+              "question": "How is that affecting your rest?",
+              "summary": "You wanted a break, but checking messages has kept you connected to work."
+            },
+            {
+              "id": "s91-q5",
+              "type": "summary_and_question",
+              "question": "What would help you feel comfortable stepping back?",
+              "summary": "You’re concerned about what you might miss while away."
+            }
+          ]
+        },
+        {
+          "id": "s92",
+          "title": "An overloaded weekend",
+          "scenario": "I said yes to several plans this weekend, and now I’m dreading how busy it will be. I don’t want to disappoint anyone by changing my mind.",
+          "questions": [
+            {
+              "id": "s92-q1",
+              "type": "open_ended",
+              "question": "What made you say yes to these plans?"
+            },
+            {
+              "id": "s92-q2",
+              "type": "open_ended",
+              "question": "How much time do you need for yourself this weekend?"
+            },
+            {
+              "id": "s92-q3",
+              "type": "open_ended",
+              "question": "What options do you see for adjusting your commitments?"
+            },
+            {
+              "id": "s92-q4",
+              "type": "summary_and_question",
+              "question": "What would make the weekend more manageable?",
+              "summary": "You agreed to several things and are now feeling stretched."
+            },
+            {
+              "id": "s92-q5",
+              "type": "summary_and_question",
+              "question": "How could you communicate your needs with care?",
+              "summary": "You’re worried that changing a plan might disappoint someone."
+            }
+          ]
+        },
+        {
+          "id": "s93",
+          "title": "Getting outside",
+          "scenario": "I know I feel better when I spend time outside, but I often stay indoors all day. Once the evening comes, I regret not making the time.",
+          "questions": [
+            {
+              "id": "s93-q1",
+              "type": "open_ended",
+              "question": "What do you notice when you spend time outdoors?"
+            },
+            {
+              "id": "s93-q2",
+              "type": "open_ended",
+              "question": "What tends to keep you inside during the day?"
+            },
+            {
+              "id": "s93-q3",
+              "type": "open_ended",
+              "question": "What kind of outdoor time would fit naturally into your routine?"
+            },
+            {
+              "id": "s93-q4",
+              "type": "summary_and_question",
+              "question": "What gets in the way?",
+              "summary": "You value being outside, yet the day often passes before you make time."
+            },
+            {
+              "id": "s93-q5",
+              "type": "summary_and_question",
+              "question": "What small opportunity could you look for earlier?",
+              "summary": "You notice regret in the evening when you haven’t gone out."
+            }
+          ]
+        },
+        {
+          "id": "s94",
+          "title": "A messy space",
+          "scenario": "My home has become cluttered, and every time I look around I feel overwhelmed. I want to tidy it, but I don’t know which part to start with.",
+          "questions": [
+            {
+              "id": "s94-q1",
+              "type": "open_ended",
+              "question": "How is the clutter affecting your experience of home?"
+            },
+            {
+              "id": "s94-q2",
+              "type": "open_ended",
+              "question": "What would you like the space to feel like?"
+            },
+            {
+              "id": "s94-q3",
+              "type": "open_ended",
+              "question": "Which area would make the biggest difference to you?"
+            },
+            {
+              "id": "s94-q4",
+              "type": "summary_and_question",
+              "question": "What would a manageable beginning look like?",
+              "summary": "You want a calmer space, but the amount to do feels overwhelming."
+            },
+            {
+              "id": "s94-q5",
+              "type": "summary_and_question",
+              "question": "How might you choose one area without needing to do everything?",
+              "summary": "Looking around brings up pressure rather than clarity."
+            }
+          ]
+        },
+        {
+          "id": "s95",
+          "title": "Finding time alone",
+          "scenario": "I enjoy being around people, but lately I haven’t had a moment to myself. I feel irritable and then guilty for wanting everyone to leave me alone.",
+          "questions": [
+            {
+              "id": "s95-q1",
+              "type": "open_ended",
+              "question": "What does time alone give you?"
+            },
+            {
+              "id": "s95-q2",
+              "type": "open_ended",
+              "question": "How do you notice when you need more space?"
+            },
+            {
+              "id": "s95-q3",
+              "type": "open_ended",
+              "question": "How might you communicate that need to others?"
+            },
+            {
+              "id": "s95-q4",
+              "type": "summary_and_question",
+              "question": "What balance would feel good to you?",
+              "summary": "You enjoy company and also need time to recharge alone."
+            },
+            {
+              "id": "s95-q5",
+              "type": "summary_and_question",
+              "question": "How might you treat that need with care?",
+              "summary": "You feel guilty about wanting space when you’re already drained."
+            }
+          ]
+        },
+        {
+          "id": "s96",
+          "title": "A changing appetite for exercise",
+          "scenario": "I used to love running with a group, but lately I prefer walking alone. Part of me worries that choosing something gentler means I’m losing motivation.",
+          "questions": [
+            {
+              "id": "s96-q1",
+              "type": "open_ended",
+              "question": "What do you enjoy about walking alone?"
+            },
+            {
+              "id": "s96-q2",
+              "type": "open_ended",
+              "question": "How has your relationship with running changed?"
+            },
+            {
+              "id": "s96-q3",
+              "type": "open_ended",
+              "question": "What does movement need to offer you at this point?"
+            },
+            {
+              "id": "s96-q4",
+              "type": "summary_and_question",
+              "question": "What feels good about that change?",
+              "summary": "Your preference has shifted from group runs to quieter walks."
+            },
+            {
+              "id": "s96-q5",
+              "type": "summary_and_question",
+              "question": "How else might you understand your choice?",
+              "summary": "You worry that a gentler activity says something about your motivation."
+            }
+          ]
+        },
+        {
+          "id": "s97",
+          "title": "Evening boundaries",
+          "scenario": "A family member often sends me messages late at night and expects a quick reply. I care about them, but I’m finding it hard to wind down.",
+          "questions": [
+            {
+              "id": "s97-q1",
+              "type": "open_ended",
+              "question": "How do the late messages affect your evenings?"
+            },
+            {
+              "id": "s97-q2",
+              "type": "open_ended",
+              "question": "What would feel like a reasonable response time?"
+            },
+            {
+              "id": "s97-q3",
+              "type": "open_ended",
+              "question": "How would you like your family member to understand your needs?"
+            },
+            {
+              "id": "s97-q4",
+              "type": "summary_and_question",
+              "question": "What boundary might support both?",
+              "summary": "You want to stay connected with your family member and protect your evenings."
+            },
+            {
+              "id": "s97-q5",
+              "type": "summary_and_question",
+              "question": "How could you talk about a different arrangement?",
+              "summary": "The expectation of an immediate reply makes it hard to unwind."
+            }
+          ]
+        },
+        {
+          "id": "s98",
+          "title": "Choosing a slower pace",
+          "scenario": "I’ve been trying to slow down, but whenever I have free time I feel like I should be productive. Even relaxing can feel like another thing I need to do well.",
+          "questions": [
+            {
+              "id": "s98-q1",
+              "type": "open_ended",
+              "question": "What does slowing down mean to you?"
+            },
+            {
+              "id": "s98-q2",
+              "type": "open_ended",
+              "question": "How do you experience free time when nothing is planned?"
+            },
+            {
+              "id": "s98-q3",
+              "type": "open_ended",
+              "question": "What helps you feel at ease without a goal?"
+            },
+            {
+              "id": "s98-q4",
+              "type": "summary_and_question",
+              "question": "What do you notice about that pattern?",
+              "summary": "You want a slower pace, but productivity expectations follow you into rest."
+            },
+            {
+              "id": "s98-q5",
+              "type": "summary_and_question",
+              "question": "What might an unstructured pause look like for you?",
+              "summary": "Even relaxation can start to feel like a task."
+            }
+          ]
+        },
+        {
+          "id": "s99",
+          "title": "A neglected appointment",
+          "scenario": "I’ve been meaning to make a routine health appointment, but I keep putting it off. It isn’t urgent, so other things always seem to take priority.",
+          "questions": [
+            {
+              "id": "s99-q1",
+              "type": "open_ended",
+              "question": "What has made the appointment difficult to arrange?"
+            },
+            {
+              "id": "s99-q2",
+              "type": "open_ended",
+              "question": "How do you feel when you remember it?"
+            },
+            {
+              "id": "s99-q3",
+              "type": "open_ended",
+              "question": "What would make taking the next step easier?"
+            },
+            {
+              "id": "s99-q4",
+              "type": "summary_and_question",
+              "question": "How would you like to prioritize it?",
+              "summary": "The appointment matters to you, but more immediate things keep taking its place."
+            },
+            {
+              "id": "s99-q5",
+              "type": "summary_and_question",
+              "question": "What would help you act on it?",
+              "summary": "You’ve been carrying a reminder to make the appointment for a while."
+            }
+          ]
+        },
+        {
+          "id": "s100",
+          "title": "An enjoyable weekend",
+          "scenario": "I had a weekend with no major plans, and I expected to be bored. Instead, I felt relaxed and found myself enjoying small things I usually rush past.",
+          "questions": [
+            {
+              "id": "s100-q1",
+              "type": "open_ended",
+              "question": "What made the weekend feel relaxing?"
+            },
+            {
+              "id": "s100-q2",
+              "type": "open_ended",
+              "question": "Which small moments did you enjoy most?"
+            },
+            {
+              "id": "s100-q3",
+              "type": "open_ended",
+              "question": "How might you make room for more experiences like that?"
+            },
+            {
+              "id": "s100-q4",
+              "type": "summary_and_question",
+              "question": "What surprised you about that?",
+              "summary": "You expected boredom but found enjoyment in an unplanned weekend."
+            },
+            {
+              "id": "s100-q5",
+              "type": "summary_and_question",
+              "question": "What would you like to carry into the coming week?",
+              "summary": "Slowing down helped you notice things you usually pass by."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "Work and career",
+      "scenarios": [
+        {
+          "id": "s10",
+          "title": "Career direction",
+          "scenario": "I’ve been in the same role for a few years, and lately the work feels predictable. I like my team and appreciate the stability, but I keep wondering whether I’m missing an opportunity to grow. I don’t know what I’d want to do instead.",
+          "questions": [
+            {
+              "id": "s10-q1",
+              "type": "open_ended",
+              "question": "What parts of your work still feel meaningful to you?"
+            },
+            {
+              "id": "s10-q2",
+              "type": "open_ended",
+              "question": "How do you notice that you’re ready for something different?"
+            },
+            {
+              "id": "s10-q3",
+              "type": "open_ended",
+              "question": "What kinds of growth are you curious about?"
+            },
+            {
+              "id": "s10-q4",
+              "type": "summary_and_question",
+              "question": "How do those needs fit together for you?",
+              "summary": "You value your team and stability, while also wanting more room to grow."
+            },
+            {
+              "id": "s10-q5",
+              "type": "summary_and_question",
+              "question": "What would you like to explore first?",
+              "summary": "You’re wondering about a change, but the direction isn’t clear yet."
+            }
+          ]
+        },
+        {
+          "id": "s11",
+          "title": "Workload and delegation",
+          "scenario": "I’m leading a project with a small team, and I keep taking on extra tasks because I want things done well. Now I’m overwhelmed, and I know I’m not giving others much room to contribute. I’m not sure how to let go without worrying about the outcome.",
+          "questions": [
+            {
+              "id": "s11-q1",
+              "type": "open_ended",
+              "question": "What feels most important about the quality of the outcome?"
+            },
+            {
+              "id": "s11-q2",
+              "type": "open_ended",
+              "question": "How do you decide which tasks to keep for yourself?"
+            },
+            {
+              "id": "s11-q3",
+              "type": "open_ended",
+              "question": "What opportunities do you see for your team to contribute differently?"
+            },
+            {
+              "id": "s11-q4",
+              "type": "summary_and_question",
+              "question": "What do you notice about that pattern?",
+              "summary": "You’re taking on more to protect the project’s quality, and it’s leaving you overwhelmed."
+            },
+            {
+              "id": "s11-q5",
+              "type": "summary_and_question",
+              "question": "How might you approach that together?",
+              "summary": "You want to give others room to contribute while feeling confident in the result."
+            }
+          ]
+        },
+        {
+          "id": "s41",
+          "title": "A difficult meeting",
+          "scenario": "I left a meeting feeling like my idea was dismissed. I didn’t say anything at the time, and now I’m wondering whether I should bring it up.",
+          "questions": [
+            {
+              "id": "s41-q1",
+              "type": "open_ended",
+              "question": "What happened in the meeting from your perspective?"
+            },
+            {
+              "id": "s41-q2",
+              "type": "open_ended",
+              "question": "How did the response to your idea affect you?"
+            },
+            {
+              "id": "s41-q3",
+              "type": "open_ended",
+              "question": "What would you hope to achieve by raising it?"
+            },
+            {
+              "id": "s41-q4",
+              "type": "summary_and_question",
+              "question": "What was happening for you then?",
+              "summary": "Your idea felt dismissed, and you stayed quiet in the moment."
+            },
+            {
+              "id": "s41-q5",
+              "type": "summary_and_question",
+              "question": "What would help you decide?",
+              "summary": "You’re considering whether to revisit the conversation."
+            }
+          ]
+        },
+        {
+          "id": "s42",
+          "title": "A new role",
+          "scenario": "I’ve recently started a new role, and I’m trying to understand what everyone expects from me. I want to contribute quickly, but I also need time to learn.",
+          "questions": [
+            {
+              "id": "s42-q1",
+              "type": "open_ended",
+              "question": "What are you most excited to contribute?"
+            },
+            {
+              "id": "s42-q2",
+              "type": "open_ended",
+              "question": "How clear do the expectations feel so far?"
+            },
+            {
+              "id": "s42-q3",
+              "type": "open_ended",
+              "question": "What would help you settle into the role?"
+            },
+            {
+              "id": "s42-q4",
+              "type": "summary_and_question",
+              "question": "How might you balance those needs?",
+              "summary": "You want to make an early contribution while giving yourself time to learn."
+            },
+            {
+              "id": "s42-q5",
+              "type": "summary_and_question",
+              "question": "What would you like to clarify first?",
+              "summary": "Some expectations still feel unclear in your new role."
+            }
+          ]
+        },
+        {
+          "id": "s43",
+          "title": "Feedback that stings",
+          "scenario": "My manager gave me feedback that surprised me. I can see some truth in it, but I keep replaying the conversation and feeling defensive.",
+          "questions": [
+            {
+              "id": "s43-q1",
+              "type": "open_ended",
+              "question": "What about the feedback surprised you?"
+            },
+            {
+              "id": "s43-q2",
+              "type": "open_ended",
+              "question": "How do you understand the part that feels true?"
+            },
+            {
+              "id": "s43-q3",
+              "type": "open_ended",
+              "question": "What would help you process the conversation?"
+            },
+            {
+              "id": "s43-q4",
+              "type": "summary_and_question",
+              "question": "What might each response be telling you?",
+              "summary": "You see value in some of the feedback, and you also feel defensive."
+            },
+            {
+              "id": "s43-q5",
+              "type": "summary_and_question",
+              "question": "How would you like to move forward with it?",
+              "summary": "The conversation has stayed on your mind since it happened."
+            }
+          ]
+        },
+        {
+          "id": "s44",
+          "title": "A project losing momentum",
+          "scenario": "Our project started with a lot of energy, but now meetings feel repetitive and decisions keep slipping. I’m not sure whether everyone still agrees on the goal.",
+          "questions": [
+            {
+              "id": "s44-q1",
+              "type": "open_ended",
+              "question": "What changes have you noticed in the team’s energy?"
+            },
+            {
+              "id": "s44-q2",
+              "type": "open_ended",
+              "question": "How clear does the project goal feel to you?"
+            },
+            {
+              "id": "s44-q3",
+              "type": "open_ended",
+              "question": "What conversation might help the team move forward?"
+            },
+            {
+              "id": "s44-q4",
+              "type": "summary_and_question",
+              "question": "What do you think needs attention?",
+              "summary": "The project’s early energy has faded and decisions are taking longer."
+            },
+            {
+              "id": "s44-q5",
+              "type": "summary_and_question",
+              "question": "How might you explore that together?",
+              "summary": "You’re unsure whether the team still shares the same goal."
+            }
+          ]
+        },
+        {
+          "id": "s45",
+          "title": "Being interrupted",
+          "scenario": "I’ve noticed that a colleague often talks over me in meetings. I don’t think they mean to be unkind, but I find myself contributing less.",
+          "questions": [
+            {
+              "id": "s45-q1",
+              "type": "open_ended",
+              "question": "How do you feel when you’re interrupted?"
+            },
+            {
+              "id": "s45-q2",
+              "type": "open_ended",
+              "question": "What have you tried in those moments?"
+            },
+            {
+              "id": "s45-q3",
+              "type": "open_ended",
+              "question": "What would make it easier to contribute?"
+            },
+            {
+              "id": "s45-q4",
+              "type": "summary_and_question",
+              "question": "How would you like to respond?",
+              "summary": "You don’t assume your colleague intends harm, and the interruptions still affect you."
+            },
+            {
+              "id": "s45-q5",
+              "type": "summary_and_question",
+              "question": "What support or change would help you participate?",
+              "summary": "You’re speaking up less as this pattern continues."
+            }
+          ]
+        },
+        {
+          "id": "s46",
+          "title": "Choosing a promotion",
+          "scenario": "I’ve been offered a promotion that comes with more responsibility. I’m proud to be considered, but I’m not sure I want the extra pressure right now.",
+          "questions": [
+            {
+              "id": "s46-q1",
+              "type": "open_ended",
+              "question": "What appeals to you about the opportunity?"
+            },
+            {
+              "id": "s46-q2",
+              "type": "open_ended",
+              "question": "How might the added responsibility affect your life?"
+            },
+            {
+              "id": "s46-q3",
+              "type": "open_ended",
+              "question": "What matters most in your decision?"
+            },
+            {
+              "id": "s46-q4",
+              "type": "summary_and_question",
+              "question": "How do you want to weigh those feelings?",
+              "summary": "You feel proud of the offer and uncertain about the pressure it brings."
+            },
+            {
+              "id": "s46-q5",
+              "type": "summary_and_question",
+              "question": "What would help you decide whether it fits?",
+              "summary": "The promotion offers growth at a time when you’re considering your capacity."
+            }
+          ]
+        },
+        {
+          "id": "s47",
+          "title": "A colleague needs help",
+          "scenario": "A colleague keeps asking me to review their work at short notice. I want to be supportive, but I’m falling behind on my own priorities.",
+          "questions": [
+            {
+              "id": "s47-q1",
+              "type": "open_ended",
+              "question": "What do you value about supporting your colleague?"
+            },
+            {
+              "id": "s47-q2",
+              "type": "open_ended",
+              "question": "How are the requests affecting your own work?"
+            },
+            {
+              "id": "s47-q3",
+              "type": "open_ended",
+              "question": "What would a workable arrangement look like?"
+            },
+            {
+              "id": "s47-q4",
+              "type": "summary_and_question",
+              "question": "How might you discuss that with your colleague?",
+              "summary": "You want to help, but the timing is affecting your priorities."
+            },
+            {
+              "id": "s47-q5",
+              "type": "summary_and_question",
+              "question": "What boundaries would make the support sustainable?",
+              "summary": "The requests have become a recurring pattern."
+            }
+          ]
+        },
+        {
+          "id": "s48",
+          "title": "Unclear expectations",
+          "scenario": "I’m working on an assignment, but the instructions are vague. I’m hesitant to ask questions because I feel like I should already know what to do.",
+          "questions": [
+            {
+              "id": "s48-q1",
+              "type": "open_ended",
+              "question": "Which parts of the assignment feel unclear?"
+            },
+            {
+              "id": "s48-q2",
+              "type": "open_ended",
+              "question": "What concerns come up when you consider asking?"
+            },
+            {
+              "id": "s48-q3",
+              "type": "open_ended",
+              "question": "What information would make it easier to begin?"
+            },
+            {
+              "id": "s48-q4",
+              "type": "summary_and_question",
+              "question": "What would be useful to clarify?",
+              "summary": "You want to do the assignment well but aren’t clear on what’s expected."
+            },
+            {
+              "id": "s48-q5",
+              "type": "summary_and_question",
+              "question": "How might you look at that assumption?",
+              "summary": "Asking questions feels uncomfortable because you think you should already know."
+            }
+          ]
+        },
+        {
+          "id": "s49",
+          "title": "Returning after time away",
+          "scenario": "I’m returning to work after several weeks away. My inbox is full, and everyone seems to have moved on without me. I feel pressure to catch up immediately.",
+          "questions": [
+            {
+              "id": "s49-q1",
+              "type": "open_ended",
+              "question": "What feels most difficult about returning?"
+            },
+            {
+              "id": "s49-q2",
+              "type": "open_ended",
+              "question": "How do you know what needs your attention first?"
+            },
+            {
+              "id": "s49-q3",
+              "type": "open_ended",
+              "question": "What would a manageable first week look like?"
+            },
+            {
+              "id": "s49-q4",
+              "type": "summary_and_question",
+              "question": "How might you set a realistic pace?",
+              "summary": "There is a lot to catch up on, and you feel pressure to do it quickly."
+            },
+            {
+              "id": "s49-q5",
+              "type": "summary_and_question",
+              "question": "What would help you reconnect with the team’s current work?",
+              "summary": "Things have moved forward while you were away."
+            }
+          ]
+        },
+        {
+          "id": "s50",
+          "title": "A job that feels safe",
+          "scenario": "My job is comfortable and pays well, but I no longer feel interested in the work. I keep wondering whether wanting more meaning is a good enough reason to consider a change.",
+          "questions": [
+            {
+              "id": "s50-q1",
+              "type": "open_ended",
+              "question": "What does the security of your current job give you?"
+            },
+            {
+              "id": "s50-q2",
+              "type": "open_ended",
+              "question": "How do you recognize meaningful work for yourself?"
+            },
+            {
+              "id": "s50-q3",
+              "type": "open_ended",
+              "question": "What options could you explore without deciding immediately?"
+            },
+            {
+              "id": "s50-q4",
+              "type": "summary_and_question",
+              "question": "What would you like to understand about that tension?",
+              "summary": "Your job provides comfort and financial security, while the work feels less engaging."
+            },
+            {
+              "id": "s50-q5",
+              "type": "summary_and_question",
+              "question": "What makes it important to you?",
+              "summary": "You’re questioning whether your desire for meaning deserves attention."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "Learning and personal growth",
+      "scenarios": [
+        {
+          "id": "s12",
+          "title": "Creativity",
+          "scenario": "I used to paint quite often, but I haven’t touched my supplies in months. Whenever I think about starting again, I worry that I won’t be any good. It feels strange because painting used to be something I did just for fun.",
+          "questions": [
+            {
+              "id": "s12-q1",
+              "type": "open_ended",
+              "question": "What did painting give you when you were doing it regularly?"
+            },
+            {
+              "id": "s12-q2",
+              "type": "open_ended",
+              "question": "How has your relationship with creativity changed?"
+            },
+            {
+              "id": "s12-q3",
+              "type": "open_ended",
+              "question": "What would make it easier to enjoy painting again?"
+            },
+            {
+              "id": "s12-q4",
+              "type": "summary_and_question",
+              "question": "What do you notice about that change?",
+              "summary": "Painting used to feel playful, and now worries about being good enough are getting in the way."
+            },
+            {
+              "id": "s12-q5",
+              "type": "summary_and_question",
+              "question": "How might you reconnect with it without judging the result?",
+              "summary": "You miss a creative activity that once felt enjoyable."
+            }
+          ]
+        },
+        {
+          "id": "s13",
+          "title": "Learning",
+          "scenario": "I signed up for a language course because I was excited to learn, but now I’m struggling to keep up. Everyone else seems to progress faster than me. I don’t want to quit, but I’m starting to dread each class.",
+          "questions": [
+            {
+              "id": "s13-q1",
+              "type": "open_ended",
+              "question": "What originally excited you about learning this language?"
+            },
+            {
+              "id": "s13-q2",
+              "type": "open_ended",
+              "question": "How are you experiencing the pace of the course?"
+            },
+            {
+              "id": "s13-q3",
+              "type": "open_ended",
+              "question": "What would make learning feel more manageable?"
+            },
+            {
+              "id": "s13-q4",
+              "type": "summary_and_question",
+              "question": "What stands out to you there?",
+              "summary": "You want to continue learning, but comparing your progress with others is making class less enjoyable."
+            },
+            {
+              "id": "s13-q5",
+              "type": "summary_and_question",
+              "question": "How would you like your learning experience to change?",
+              "summary": "The course is beginning to feel stressful rather than exciting."
+            }
+          ]
+        },
+        {
+          "id": "s14",
+          "title": "Self-confidence",
+          "scenario": "I was asked to speak at a local event, and my first reaction was excitement. Then I started wondering why they chose me and whether I’d have anything useful to say. I haven’t responded yet because I keep changing my mind.",
+          "questions": [
+            {
+              "id": "s14-q1",
+              "type": "open_ended",
+              "question": "What excited you about the invitation?"
+            },
+            {
+              "id": "s14-q2",
+              "type": "open_ended",
+              "question": "How do you experience the doubts that came up afterward?"
+            },
+            {
+              "id": "s14-q3",
+              "type": "open_ended",
+              "question": "What would you want to share if you chose to speak?"
+            },
+            {
+              "id": "s14-q4",
+              "type": "summary_and_question",
+              "question": "What do you notice about those two reactions?",
+              "summary": "You felt excited at first, and then doubts about your contribution appeared."
+            },
+            {
+              "id": "s14-q5",
+              "type": "summary_and_question",
+              "question": "What would help you choose in a way that feels true to you?",
+              "summary": "You’re undecided about responding because your confidence keeps shifting."
+            }
+          ]
+        },
+        {
+          "id": "s51",
+          "title": "Starting a course",
+          "scenario": "I bought an online course I was excited about, but I haven’t opened it in weeks. I think about catching up, then the number of lessons puts me off.",
+          "questions": [
+            {
+              "id": "s51-q1",
+              "type": "open_ended",
+              "question": "What drew you to the course?"
+            },
+            {
+              "id": "s51-q2",
+              "type": "open_ended",
+              "question": "How does seeing the remaining lessons affect you?"
+            },
+            {
+              "id": "s51-q3",
+              "type": "open_ended",
+              "question": "What would make returning to it feel easier?"
+            },
+            {
+              "id": "s51-q4",
+              "type": "summary_and_question",
+              "question": "What pace would suit you now?",
+              "summary": "You’re still interested in the course, but the amount left feels discouraging."
+            },
+            {
+              "id": "s51-q5",
+              "type": "summary_and_question",
+              "question": "How might you begin again without needing to catch up?",
+              "summary": "You’ve been away from the lessons for a few weeks."
+            }
+          ]
+        },
+        {
+          "id": "s52",
+          "title": "Fear of being a beginner",
+          "scenario": "I want to try a dance class, but I’m worried everyone else will know what they’re doing. I keep waiting until I feel confident enough to go.",
+          "questions": [
+            {
+              "id": "s52-q1",
+              "type": "open_ended",
+              "question": "What attracts you to dancing?"
+            },
+            {
+              "id": "s52-q2",
+              "type": "open_ended",
+              "question": "How do you usually feel when you’re learning something new?"
+            },
+            {
+              "id": "s52-q3",
+              "type": "open_ended",
+              "question": "What might help you feel comfortable at your first class?"
+            },
+            {
+              "id": "s52-q4",
+              "type": "summary_and_question",
+              "question": "What would you like to make room for?",
+              "summary": "You’re curious about dancing and worried about being inexperienced."
+            },
+            {
+              "id": "s52-q5",
+              "type": "summary_and_question",
+              "question": "How might confidence develop through the experience itself?",
+              "summary": "You’ve been waiting for confidence before going."
+            }
+          ]
+        },
+        {
+          "id": "s53",
+          "title": "A hard book",
+          "scenario": "I started reading a book that everyone recommends, but I’m not enjoying it. I keep going because I feel like I should learn something from it.",
+          "questions": [
+            {
+              "id": "s53-q1",
+              "type": "open_ended",
+              "question": "What did you hope to gain from the book?"
+            },
+            {
+              "id": "s53-q2",
+              "type": "open_ended",
+              "question": "How are you experiencing it so far?"
+            },
+            {
+              "id": "s53-q3",
+              "type": "open_ended",
+              "question": "What would you prefer to read or learn about?"
+            },
+            {
+              "id": "s53-q4",
+              "type": "summary_and_question",
+              "question": "What matters more to you in this choice?",
+              "summary": "The book came highly recommended, but reading it isn’t enjoyable for you."
+            },
+            {
+              "id": "s53-q5",
+              "type": "summary_and_question",
+              "question": "How would you like to decide whether to keep reading?",
+              "summary": "You feel an obligation to continue because the book might teach you something."
+            }
+          ]
+        },
+        {
+          "id": "s54",
+          "title": "Learning from a mistake",
+          "scenario": "I made a mistake while presenting something I’d prepared carefully. People were kind about it, but I keep thinking it means I’m not good at presenting.",
+          "questions": [
+            {
+              "id": "s54-q1",
+              "type": "open_ended",
+              "question": "What do you remember about the presentation as a whole?"
+            },
+            {
+              "id": "s54-q2",
+              "type": "open_ended",
+              "question": "How are you interpreting the mistake?"
+            },
+            {
+              "id": "s54-q3",
+              "type": "open_ended",
+              "question": "What would you like to learn from the experience?"
+            },
+            {
+              "id": "s54-q4",
+              "type": "summary_and_question",
+              "question": "What else might the experience show you?",
+              "summary": "One mistake is making you question your ability, even though people responded kindly."
+            },
+            {
+              "id": "s54-q5",
+              "type": "summary_and_question",
+              "question": "How would you like to approach your next presentation?",
+              "summary": "You prepared carefully and still encountered an unexpected moment."
+            }
+          ]
+        },
+        {
+          "id": "s55",
+          "title": "Practicing a language",
+          "scenario": "I can understand a new language fairly well, but I freeze when I try to speak it. I worry that people will be impatient while I search for words.",
+          "questions": [
+            {
+              "id": "s55-q1",
+              "type": "open_ended",
+              "question": "What happens for you when you start speaking?"
+            },
+            {
+              "id": "s55-q2",
+              "type": "open_ended",
+              "question": "Where do you feel most comfortable practicing?"
+            },
+            {
+              "id": "s55-q3",
+              "type": "open_ended",
+              "question": "What kind of response from others would help you?"
+            },
+            {
+              "id": "s55-q4",
+              "type": "summary_and_question",
+              "question": "What would make speaking feel safer?",
+              "summary": "Your understanding has grown, but speaking still brings anxiety."
+            },
+            {
+              "id": "s55-q5",
+              "type": "summary_and_question",
+              "question": "How could you create opportunities to practice at your own pace?",
+              "summary": "You worry others might be impatient when you pause."
+            }
+          ]
+        },
+        {
+          "id": "s56",
+          "title": "A creative comparison",
+          "scenario": "I shared a piece of writing online, then saw someone else’s work and immediately felt mine wasn’t good enough. I’m now tempted to take mine down.",
+          "questions": [
+            {
+              "id": "s56-q1",
+              "type": "open_ended",
+              "question": "What mattered to you about sharing your writing?"
+            },
+            {
+              "id": "s56-q2",
+              "type": "open_ended",
+              "question": "How did the comparison change how you felt?"
+            },
+            {
+              "id": "s56-q3",
+              "type": "open_ended",
+              "question": "What would you want to remember about your own work?"
+            },
+            {
+              "id": "s56-q4",
+              "type": "summary_and_question",
+              "question": "What changed in that moment?",
+              "summary": "You felt able to share your writing until comparing it with someone else’s."
+            },
+            {
+              "id": "s56-q5",
+              "type": "summary_and_question",
+              "question": "What choice would feel most supportive of your creativity?",
+              "summary": "You’re considering taking your work down because of self-doubt."
+            }
+          ]
+        },
+        {
+          "id": "s57",
+          "title": "Changing a habit",
+          "scenario": "I want to read before bed instead of scrolling, but by the evening I feel too tired to make the switch. I keep planning to start tomorrow.",
+          "questions": [
+            {
+              "id": "s57-q1",
+              "type": "open_ended",
+              "question": "What do you enjoy about reading before bed?"
+            },
+            {
+              "id": "s57-q2",
+              "type": "open_ended",
+              "question": "How does scrolling fit into your evening?"
+            },
+            {
+              "id": "s57-q3",
+              "type": "open_ended",
+              "question": "What would make reading easier when you’re tired?"
+            },
+            {
+              "id": "s57-q4",
+              "type": "summary_and_question",
+              "question": "How could the change fit the energy you have?",
+              "summary": "You want a different bedtime habit, but your energy is low by then."
+            },
+            {
+              "id": "s57-q5",
+              "type": "summary_and_question",
+              "question": "What feels possible tonight?",
+              "summary": "You’ve been putting the change off until tomorrow."
+            }
+          ]
+        },
+        {
+          "id": "s58",
+          "title": "Seeking feedback",
+          "scenario": "I’m working on a personal project and would like feedback, but I’m afraid someone will point out flaws I haven’t noticed. So I keep polishing it alone.",
+          "questions": [
+            {
+              "id": "s58-q1",
+              "type": "open_ended",
+              "question": "What kind of feedback would be useful to you?"
+            },
+            {
+              "id": "s58-q2",
+              "type": "open_ended",
+              "question": "How does working on it alone feel at this stage?"
+            },
+            {
+              "id": "s58-q3",
+              "type": "open_ended",
+              "question": "Who could offer feedback in a way you trust?"
+            },
+            {
+              "id": "s58-q4",
+              "type": "summary_and_question",
+              "question": "What would help you feel ready to share?",
+              "summary": "You want another perspective and also worry about what it might reveal."
+            },
+            {
+              "id": "s58-q5",
+              "type": "summary_and_question",
+              "question": "How might you decide when it’s ready for someone else to see?",
+              "summary": "You’ve kept polishing the project rather than asking for feedback."
+            }
+          ]
+        },
+        {
+          "id": "s59",
+          "title": "An unfinished goal",
+          "scenario": "I set a goal at the beginning of the year and haven’t made much progress. I’m not sure whether it still matters to me or whether I’m avoiding the effort.",
+          "questions": [
+            {
+              "id": "s59-q1",
+              "type": "open_ended",
+              "question": "What made this goal meaningful when you set it?"
+            },
+            {
+              "id": "s59-q2",
+              "type": "open_ended",
+              "question": "How has your interest changed since then?"
+            },
+            {
+              "id": "s59-q3",
+              "type": "open_ended",
+              "question": "What would you learn by revisiting the goal now?"
+            },
+            {
+              "id": "s59-q4",
+              "type": "summary_and_question",
+              "question": "How could you explore that distinction?",
+              "summary": "You’re unsure whether the goal no longer fits or whether something is getting in the way."
+            },
+            {
+              "id": "s59-q5",
+              "type": "summary_and_question",
+              "question": "What would a useful next decision look like?",
+              "summary": "There has been less progress than you expected."
+            }
+          ]
+        },
+        {
+          "id": "s60",
+          "title": "A new perspective",
+          "scenario": "I had a conversation with someone who disagreed with me, and afterward I realized I might have been too quick to dismiss their view. I feel embarrassed about it.",
+          "questions": [
+            {
+              "id": "s60-q1",
+              "type": "open_ended",
+              "question": "What did you notice about your response during the conversation?"
+            },
+            {
+              "id": "s60-q2",
+              "type": "open_ended",
+              "question": "How has your view changed since then?"
+            },
+            {
+              "id": "s60-q3",
+              "type": "open_ended",
+              "question": "What would you like to do with that realization?"
+            },
+            {
+              "id": "s60-q4",
+              "type": "summary_and_question",
+              "question": "What might that awareness make possible?",
+              "summary": "You’re seeing the conversation differently now and feel embarrassed about your response."
+            },
+            {
+              "id": "s60-q5",
+              "type": "summary_and_question",
+              "question": "How would you like to reconnect or reflect on it?",
+              "summary": "You think you may have dismissed the other person too quickly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "Money and decisions",
+      "scenarios": [
+        {
+          "id": "s15",
+          "title": "Money and security",
+          "scenario": "I’m earning enough to cover my bills, but I still feel anxious whenever I spend money on something enjoyable. I save regularly, yet it never feels like enough. I’d like to feel more relaxed without becoming careless about my future.",
+          "questions": [
+            {
+              "id": "s15-q1",
+              "type": "open_ended",
+              "question": "What does financial security mean to you?"
+            },
+            {
+              "id": "s15-q2",
+              "type": "open_ended",
+              "question": "How do you decide when spending feels worthwhile?"
+            },
+            {
+              "id": "s15-q3",
+              "type": "open_ended",
+              "question": "What experiences would you like to make room for?"
+            },
+            {
+              "id": "s15-q4",
+              "type": "summary_and_question",
+              "question": "What do you make of that?",
+              "summary": "You’re saving consistently, but the sense of security you want hasn’t followed."
+            },
+            {
+              "id": "s15-q5",
+              "type": "summary_and_question",
+              "question": "How might you define a balance that works for you?",
+              "summary": "You want to enjoy your money while also caring for your future."
+            }
+          ]
+        },
+        {
+          "id": "s16",
+          "title": "Decision-making",
+          "scenario": "I’ve been offered a place on a course I was excited about, but it’s more expensive than I expected. I can afford it if I use some savings, although that makes me uncomfortable. I keep going back and forth and wish the choice felt clearer.",
+          "questions": [
+            {
+              "id": "s16-q1",
+              "type": "open_ended",
+              "question": "What attracted you to the course in the first place?"
+            },
+            {
+              "id": "s16-q2",
+              "type": "open_ended",
+              "question": "How would using your savings affect your sense of security?"
+            },
+            {
+              "id": "s16-q3",
+              "type": "open_ended",
+              "question": "What information would help you make a decision you feel comfortable with?"
+            },
+            {
+              "id": "s16-q4",
+              "type": "summary_and_question",
+              "question": "What matters most to you in that trade-off?",
+              "summary": "The course feels exciting, and paying for it would mean using savings you value."
+            },
+            {
+              "id": "s16-q5",
+              "type": "summary_and_question",
+              "question": "How would you like to decide?",
+              "summary": "You’ve been going back and forth between the opportunity and the cost."
+            }
+          ]
+        },
+        {
+          "id": "s61",
+          "title": "Planning a holiday",
+          "scenario": "I want to book a holiday, but I feel uneasy spending so much on one trip. I’ve saved for it, yet I keep imagining other things the money could cover.",
+          "questions": [
+            {
+              "id": "s61-q1",
+              "type": "open_ended",
+              "question": "What would this holiday give you?"
+            },
+            {
+              "id": "s61-q2",
+              "type": "open_ended",
+              "question": "How did you decide how much to save?"
+            },
+            {
+              "id": "s61-q3",
+              "type": "open_ended",
+              "question": "What concerns come up when you imagine booking it?"
+            },
+            {
+              "id": "s61-q4",
+              "type": "summary_and_question",
+              "question": "What would help you make the decision?",
+              "summary": "You saved for a trip you want, and spending the money still feels uncomfortable."
+            },
+            {
+              "id": "s61-q5",
+              "type": "summary_and_question",
+              "question": "How would you like to weigh them?",
+              "summary": "You’re considering the holiday alongside other possible uses for your savings."
+            }
+          ]
+        },
+        {
+          "id": "s62",
+          "title": "A shared expense",
+          "scenario": "My friend and I are planning a weekend away, but we have different budgets. I don’t want money to make things awkward, so I’ve avoided bringing it up.",
+          "questions": [
+            {
+              "id": "s62-q1",
+              "type": "open_ended",
+              "question": "What budget feels comfortable for you?"
+            },
+            {
+              "id": "s62-q2",
+              "type": "open_ended",
+              "question": "How do you imagine your friend might experience this conversation?"
+            },
+            {
+              "id": "s62-q3",
+              "type": "open_ended",
+              "question": "What would help you both plan a trip you enjoy?"
+            },
+            {
+              "id": "s62-q4",
+              "type": "summary_and_question",
+              "question": "How might you start that conversation?",
+              "summary": "You want the trip to feel enjoyable while respecting different budgets."
+            },
+            {
+              "id": "s62-q5",
+              "type": "summary_and_question",
+              "question": "What might become easier if you talked about it?",
+              "summary": "Avoiding the money discussion has kept things comfortable for now."
+            }
+          ]
+        },
+        {
+          "id": "s63",
+          "title": "Buying something useful",
+          "scenario": "My laptop is getting slow, and replacing it would make some things easier. It still works, though, and I feel guilty about spending money before it completely breaks.",
+          "questions": [
+            {
+              "id": "s63-q1",
+              "type": "open_ended",
+              "question": "How is the laptop affecting your daily life?"
+            },
+            {
+              "id": "s63-q2",
+              "type": "open_ended",
+              "question": "What matters most to you in deciding when to replace it?"
+            },
+            {
+              "id": "s63-q3",
+              "type": "open_ended",
+              "question": "What options are you considering?"
+            },
+            {
+              "id": "s63-q4",
+              "type": "summary_and_question",
+              "question": "How would you like to evaluate that trade-off?",
+              "summary": "The laptop still works, but its performance is creating friction."
+            },
+            {
+              "id": "s63-q5",
+              "type": "summary_and_question",
+              "question": "Where do you think that expectation comes from?",
+              "summary": "You feel guilty about replacing something before it breaks."
+            }
+          ]
+        },
+        {
+          "id": "s64",
+          "title": "Supporting a relative",
+          "scenario": "A relative has asked to borrow money. I want to help, but I’m worried about what might happen to our relationship if they can’t pay it back.",
+          "questions": [
+            {
+              "id": "s64-q1",
+              "type": "open_ended",
+              "question": "What does helping your relative mean to you?"
+            },
+            {
+              "id": "s64-q2",
+              "type": "open_ended",
+              "question": "How much could you comfortably afford to lend or give?"
+            },
+            {
+              "id": "s64-q3",
+              "type": "open_ended",
+              "question": "What concerns do you have about the relationship?"
+            },
+            {
+              "id": "s64-q4",
+              "type": "summary_and_question",
+              "question": "What feels important to clarify?",
+              "summary": "You care about your relative and also want to protect your relationship and finances."
+            },
+            {
+              "id": "s64-q5",
+              "type": "summary_and_question",
+              "question": "How would you like to discuss expectations before deciding?",
+              "summary": "You’re worried repayment might become difficult."
+            }
+          ]
+        },
+        {
+          "id": "s65",
+          "title": "An unexpected bill",
+          "scenario": "I received an unexpected bill, and even though I can cover it, I feel unsettled. It has made me question whether I’m as prepared for emergencies as I thought.",
+          "questions": [
+            {
+              "id": "s65-q1",
+              "type": "open_ended",
+              "question": "What about the bill felt most unsettling?"
+            },
+            {
+              "id": "s65-q2",
+              "type": "open_ended",
+              "question": "How do you currently prepare for unexpected expenses?"
+            },
+            {
+              "id": "s65-q3",
+              "type": "open_ended",
+              "question": "What would help you feel more secure?"
+            },
+            {
+              "id": "s65-q4",
+              "type": "summary_and_question",
+              "question": "What would you like to understand about that feeling?",
+              "summary": "You can pay the bill, but it has shaken your sense of preparedness."
+            },
+            {
+              "id": "s65-q5",
+              "type": "summary_and_question",
+              "question": "What would be a useful next step?",
+              "summary": "The expense has prompted you to reconsider your emergency plans."
+            }
+          ]
+        },
+        {
+          "id": "s66",
+          "title": "A costly invitation",
+          "scenario": "Friends invited me to a celebration abroad. I’d love to be there, but the travel and accommodation would cost more than I’m comfortable spending.",
+          "questions": [
+            {
+              "id": "s66-q1",
+              "type": "open_ended",
+              "question": "What would attending mean to you?"
+            },
+            {
+              "id": "s66-q2",
+              "type": "open_ended",
+              "question": "How would the expense affect your other priorities?"
+            },
+            {
+              "id": "s66-q3",
+              "type": "open_ended",
+              "question": "What ways of celebrating with your friends could you consider?"
+            },
+            {
+              "id": "s66-q4",
+              "type": "summary_and_question",
+              "question": "What matters most as you decide?",
+              "summary": "You want to share an important occasion and also respect your budget."
+            },
+            {
+              "id": "s66-q5",
+              "type": "summary_and_question",
+              "question": "How would you like to communicate your decision?",
+              "summary": "The trip costs more than feels comfortable right now."
+            }
+          ]
+        },
+        {
+          "id": "s67",
+          "title": "Saving for competing goals",
+          "scenario": "I’m saving for a home and also want to take time off to travel. Both goals matter to me, but I feel like choosing one means giving up the other.",
+          "questions": [
+            {
+              "id": "s67-q1",
+              "type": "open_ended",
+              "question": "What does each goal represent for you?"
+            },
+            {
+              "id": "s67-q2",
+              "type": "open_ended",
+              "question": "How do you imagine your life with each option?"
+            },
+            {
+              "id": "s67-q3",
+              "type": "open_ended",
+              "question": "What different ways could you combine or sequence them?"
+            },
+            {
+              "id": "s67-q4",
+              "type": "summary_and_question",
+              "question": "What do you want to prioritize now?",
+              "summary": "Both a home and travel feel meaningful, and the choice seems difficult."
+            },
+            {
+              "id": "s67-q5",
+              "type": "summary_and_question",
+              "question": "What possibilities exist between all or nothing?",
+              "summary": "You’re concerned that choosing one goal means losing the other."
+            }
+          ]
+        },
+        {
+          "id": "s68",
+          "title": "A subscription review",
+          "scenario": "I noticed I’m paying for several services I barely use. I keep them because I might need them someday, but the total adds up.",
+          "questions": [
+            {
+              "id": "s68-q1",
+              "type": "open_ended",
+              "question": "What value do these services give you today?"
+            },
+            {
+              "id": "s68-q2",
+              "type": "open_ended",
+              "question": "How do you decide whether a possible future use is worth the cost?"
+            },
+            {
+              "id": "s68-q3",
+              "type": "open_ended",
+              "question": "Which services would you miss most?"
+            },
+            {
+              "id": "s68-q4",
+              "type": "summary_and_question",
+              "question": "How do you feel about that trade-off?",
+              "summary": "You’re paying for the possibility of using services that are mostly idle."
+            },
+            {
+              "id": "s68-q5",
+              "type": "summary_and_question",
+              "question": "What would make reviewing the subscriptions manageable?",
+              "summary": "The combined cost has become more noticeable to you."
+            }
+          ]
+        },
+        {
+          "id": "s69",
+          "title": "A move for lower rent",
+          "scenario": "I could save money by moving farther from the city, but I like being close to my friends and favorite places. I’m struggling to compare the financial benefit with the lifestyle change.",
+          "questions": [
+            {
+              "id": "s69-q1",
+              "type": "open_ended",
+              "question": "What do you value about where you live now?"
+            },
+            {
+              "id": "s69-q2",
+              "type": "open_ended",
+              "question": "How would the savings change your financial situation?"
+            },
+            {
+              "id": "s69-q3",
+              "type": "open_ended",
+              "question": "What would you want daily life to look like after a move?"
+            },
+            {
+              "id": "s69-q4",
+              "type": "summary_and_question",
+              "question": "How would you like to weigh those effects?",
+              "summary": "Moving could reduce your costs while changing your access to people and places."
+            },
+            {
+              "id": "s69-q5",
+              "type": "summary_and_question",
+              "question": "What information would make the decision clearer?",
+              "summary": "You’re comparing financial security with the lifestyle you enjoy."
+            }
+          ]
+        },
+        {
+          "id": "s70",
+          "title": "A gift budget",
+          "scenario": "I love giving thoughtful gifts, but I often spend more than I planned. When birthdays come around, I feel torn between generosity and staying within my budget.",
+          "questions": [
+            {
+              "id": "s70-q1",
+              "type": "open_ended",
+              "question": "What does giving a thoughtful gift mean to you?"
+            },
+            {
+              "id": "s70-q2",
+              "type": "open_ended",
+              "question": "How do you usually decide how much to spend?"
+            },
+            {
+              "id": "s70-q3",
+              "type": "open_ended",
+              "question": "What other ways could you show care within your budget?"
+            },
+            {
+              "id": "s70-q4",
+              "type": "summary_and_question",
+              "question": "What would a balance between them look like?",
+              "summary": "You value generosity and also want to stay comfortable financially."
+            },
+            {
+              "id": "s70-q5",
+              "type": "summary_and_question",
+              "question": "How might you prepare for the next one?",
+              "summary": "Gift occasions often lead you to spend more than planned."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "Life changes and belonging",
+      "scenarios": [
+        {
+          "id": "s17",
+          "title": "Home and belonging",
+          "scenario": "I moved to a new city six months ago for a fresh start. There are things I like about living here, but I still don’t feel settled. I miss familiar places and people, and I’m beginning to wonder whether moving was the right choice.",
+          "questions": [
+            {
+              "id": "s17-q1",
+              "type": "open_ended",
+              "question": "What has felt good about your new city so far?"
+            },
+            {
+              "id": "s17-q2",
+              "type": "open_ended",
+              "question": "How would you describe the feeling of being settled?"
+            },
+            {
+              "id": "s17-q3",
+              "type": "open_ended",
+              "question": "What do you miss most about where you lived before?"
+            },
+            {
+              "id": "s17-q4",
+              "type": "summary_and_question",
+              "question": "How are you making sense of that?",
+              "summary": "You came looking for a fresh start, while also missing the familiarity you left behind."
+            },
+            {
+              "id": "s17-q5",
+              "type": "summary_and_question",
+              "question": "What might help you understand what you need next?",
+              "summary": "You’re questioning the move because you don’t yet feel at home."
+            }
+          ]
+        },
+        {
+          "id": "s18",
+          "title": "Grief and change",
+          "scenario": "Since my dog died, the house feels different. Some days I’m doing fine, and then I notice an empty spot on the sofa and feel sad all over again. People keep suggesting I get another dog, but I’m not sure what I want yet.",
+          "questions": [
+            {
+              "id": "s18-q1",
+              "type": "open_ended",
+              "question": "What have you been missing most about your dog?"
+            },
+            {
+              "id": "s18-q2",
+              "type": "open_ended",
+              "question": "How have the changes at home been feeling for you?"
+            },
+            {
+              "id": "s18-q3",
+              "type": "open_ended",
+              "question": "What kind of support would feel helpful right now?"
+            },
+            {
+              "id": "s18-q4",
+              "type": "summary_and_question",
+              "question": "How have you been making space for those moments?",
+              "summary": "Your grief comes and goes, and familiar places sometimes bring it back."
+            },
+            {
+              "id": "s18-q5",
+              "type": "summary_and_question",
+              "question": "What feels right for you at this point?",
+              "summary": "People are suggesting another dog, while you’re still unsure what you want."
+            }
+          ]
+        },
+        {
+          "id": "s19",
+          "title": "Identity and life transition",
+          "scenario": "My children have recently moved out, and the house is much quieter. I’m proud of them, but I also feel a little lost. So much of my life revolved around caring for them that I’m not sure what I want this next chapter to look like.",
+          "questions": [
+            {
+              "id": "s19-q1",
+              "type": "open_ended",
+              "question": "What has this transition been like for you?"
+            },
+            {
+              "id": "s19-q2",
+              "type": "open_ended",
+              "question": "What parts of your life would you like to reconnect with?"
+            },
+            {
+              "id": "s19-q3",
+              "type": "open_ended",
+              "question": "How would you like to feel in this next chapter?"
+            },
+            {
+              "id": "s19-q4",
+              "type": "summary_and_question",
+              "question": "What has been the hardest part of that change?",
+              "summary": "You’re proud of your children and also adjusting to a quieter home."
+            },
+            {
+              "id": "s19-q5",
+              "type": "summary_and_question",
+              "question": "What are you curious about rediscovering?",
+              "summary": "Caring for your children has been central to your life, and you’re now exploring what comes next."
+            }
+          ]
+        },
+        {
+          "id": "s71",
+          "title": "Moving in together",
+          "scenario": "My partner and I are planning to move in together. I’m excited, but I’m also worried about losing the quiet routines I’ve built while living alone.",
+          "questions": [
+            {
+              "id": "s71-q1",
+              "type": "open_ended",
+              "question": "What are you most excited about sharing?"
+            },
+            {
+              "id": "s71-q2",
+              "type": "open_ended",
+              "question": "Which routines feel important to keep?"
+            },
+            {
+              "id": "s71-q3",
+              "type": "open_ended",
+              "question": "How would you like to discuss personal space together?"
+            },
+            {
+              "id": "s71-q4",
+              "type": "summary_and_question",
+              "question": "What would that balance look like?",
+              "summary": "You’re looking forward to living together and want to protect some independence."
+            },
+            {
+              "id": "s71-q5",
+              "type": "summary_and_question",
+              "question": "How might you make room for them in a shared home?",
+              "summary": "Your quiet routines matter to you as you plan the move."
+            }
+          ]
+        },
+        {
+          "id": "s72",
+          "title": "An empty neighborhood",
+          "scenario": "Several neighbors I was close to have moved away. I still like my home, but the street feels less familiar, and I haven’t connected with the new people yet.",
+          "questions": [
+            {
+              "id": "s72-q1",
+              "type": "open_ended",
+              "question": "What did those neighborhood connections mean to you?"
+            },
+            {
+              "id": "s72-q2",
+              "type": "open_ended",
+              "question": "How has the change affected your sense of home?"
+            },
+            {
+              "id": "s72-q3",
+              "type": "open_ended",
+              "question": "What would help you feel more connected locally?"
+            },
+            {
+              "id": "s72-q4",
+              "type": "summary_and_question",
+              "question": "What do you miss most?",
+              "summary": "You still like your home, but familiar relationships nearby have changed."
+            },
+            {
+              "id": "s72-q5",
+              "type": "summary_and_question",
+              "question": "What kind of contact would feel comfortable?",
+              "summary": "You haven’t yet connected with the new neighbors."
+            }
+          ]
+        },
+        {
+          "id": "s73",
+          "title": "A new routine after retirement",
+          "scenario": "I recently retired and expected to feel relieved. Instead, my days feel strangely unstructured, and I’m not sure how I want to spend them.",
+          "questions": [
+            {
+              "id": "s73-q1",
+              "type": "open_ended",
+              "question": "What has surprised you most about retirement?"
+            },
+            {
+              "id": "s73-q2",
+              "type": "open_ended",
+              "question": "Which parts of your former routine do you miss?"
+            },
+            {
+              "id": "s73-q3",
+              "type": "open_ended",
+              "question": "What would you like your days to make room for?"
+            },
+            {
+              "id": "s73-q4",
+              "type": "summary_and_question",
+              "question": "What kind of rhythm might suit you now?",
+              "summary": "You expected relief, and the lack of structure has felt unsettling."
+            },
+            {
+              "id": "s73-q5",
+              "type": "summary_and_question",
+              "question": "What are you curious to explore?",
+              "summary": "You’re adjusting to having more choice over your time."
+            }
+          ]
+        },
+        {
+          "id": "s74",
+          "title": "Caring for a parent",
+          "scenario": "My parent needs more help than they used to, and I’ve started taking them to appointments. I’m glad I can help, but I’m worried about how much more I can take on.",
+          "questions": [
+            {
+              "id": "s74-q1",
+              "type": "open_ended",
+              "question": "What does supporting your parent mean to you?"
+            },
+            {
+              "id": "s74-q2",
+              "type": "open_ended",
+              "question": "How is the added responsibility affecting your life?"
+            },
+            {
+              "id": "s74-q3",
+              "type": "open_ended",
+              "question": "Who else might be part of a support conversation?"
+            },
+            {
+              "id": "s74-q4",
+              "type": "summary_and_question",
+              "question": "What support would help you continue sustainably?",
+              "summary": "You’re glad to help your parent and concerned about your capacity."
+            },
+            {
+              "id": "s74-q5",
+              "type": "summary_and_question",
+              "question": "How would you like to plan for those changes?",
+              "summary": "Your parent’s needs are changing and so is your role."
+            }
+          ]
+        },
+        {
+          "id": "s75",
+          "title": "An unexpected change of plans",
+          "scenario": "I had planned to move abroad, but the opportunity fell through. Everyone says something else will come along, yet I’m still disappointed about the life I imagined.",
+          "questions": [
+            {
+              "id": "s75-q1",
+              "type": "open_ended",
+              "question": "What were you most looking forward to about the move?"
+            },
+            {
+              "id": "s75-q2",
+              "type": "open_ended",
+              "question": "How are you experiencing the disappointment?"
+            },
+            {
+              "id": "s75-q3",
+              "type": "open_ended",
+              "question": "What would feel supportive while you adjust?"
+            },
+            {
+              "id": "s75-q4",
+              "type": "summary_and_question",
+              "question": "What did that imagined life mean to you?",
+              "summary": "The opportunity fell through, and you’re grieving a future you had pictured."
+            },
+            {
+              "id": "s75-q5",
+              "type": "summary_and_question",
+              "question": "What do you need at this stage?",
+              "summary": "Others are encouraging you to look ahead while you still feel disappointed."
+            }
+          ]
+        },
+        {
+          "id": "s76",
+          "title": "A changing friendship group",
+          "scenario": "My friends have started having children, and our gatherings look different now. I’m happy for them, but I sometimes feel out of place and miss how things used to be.",
+          "questions": [
+            {
+              "id": "s76-q1",
+              "type": "open_ended",
+              "question": "What do you miss about your old gatherings?"
+            },
+            {
+              "id": "s76-q2",
+              "type": "open_ended",
+              "question": "How have you been experiencing the changes?"
+            },
+            {
+              "id": "s76-q3",
+              "type": "open_ended",
+              "question": "What kind of connection with your friends would you like now?"
+            },
+            {
+              "id": "s76-q4",
+              "type": "summary_and_question",
+              "question": "How do you hold both feelings?",
+              "summary": "You’re happy for your friends while missing the way you used to spend time together."
+            },
+            {
+              "id": "s76-q5",
+              "type": "summary_and_question",
+              "question": "What might help you feel included?",
+              "summary": "The group’s routines are changing and you sometimes feel out of place."
+            }
+          ]
+        },
+        {
+          "id": "s77",
+          "title": "Leaving a familiar place",
+          "scenario": "I’ve lived in the same neighborhood for years and have a chance to move somewhere bigger. I like the new place, but leaving familiar streets and routines makes me emotional.",
+          "questions": [
+            {
+              "id": "s77-q1",
+              "type": "open_ended",
+              "question": "What has this neighborhood meant to you?"
+            },
+            {
+              "id": "s77-q2",
+              "type": "open_ended",
+              "question": "What appeals to you about the new place?"
+            },
+            {
+              "id": "s77-q3",
+              "type": "open_ended",
+              "question": "How would you like to honor what you’re leaving?"
+            },
+            {
+              "id": "s77-q4",
+              "type": "summary_and_question",
+              "question": "What feels most important in the choice?",
+              "summary": "The new home offers something you want, while your current neighborhood holds many memories."
+            },
+            {
+              "id": "s77-q5",
+              "type": "summary_and_question",
+              "question": "What do you think you would miss most?",
+              "summary": "Leaving familiar routines brings up more emotion than you expected."
+            }
+          ]
+        },
+        {
+          "id": "s78",
+          "title": "Life after a breakup",
+          "scenario": "Since my relationship ended, I’ve been trying to keep busy. Whenever things get quiet, I notice how much I miss having someone to share the small parts of my day with.",
+          "questions": [
+            {
+              "id": "s78-q1",
+              "type": "open_ended",
+              "question": "What have the quiet moments been like for you?"
+            },
+            {
+              "id": "s78-q2",
+              "type": "open_ended",
+              "question": "Which parts of daily connection do you miss most?"
+            },
+            {
+              "id": "s78-q3",
+              "type": "open_ended",
+              "question": "What support feels comforting right now?"
+            },
+            {
+              "id": "s78-q4",
+              "type": "summary_and_question",
+              "question": "What would help you through those moments?",
+              "summary": "Keeping busy helps fill the day, while quieter moments bring up a sense of loss."
+            },
+            {
+              "id": "s78-q5",
+              "type": "summary_and_question",
+              "question": "How might you find connection while giving yourself space to heal?",
+              "summary": "You miss sharing everyday experiences with someone."
+            }
+          ]
+        },
+        {
+          "id": "s79",
+          "title": "A milestone birthday",
+          "scenario": "My birthday is coming up, and I’m thinking about where I expected to be by now. Some things have gone well, but I’m focused on the milestones I haven’t reached.",
+          "questions": [
+            {
+              "id": "s79-q1",
+              "type": "open_ended",
+              "question": "Which expectations are coming to mind?"
+            },
+            {
+              "id": "s79-q2",
+              "type": "open_ended",
+              "question": "What are you proud of in the life you have built?"
+            },
+            {
+              "id": "s79-q3",
+              "type": "open_ended",
+              "question": "How would you like to approach the coming year?"
+            },
+            {
+              "id": "s79-q4",
+              "type": "summary_and_question",
+              "question": "What does that comparison bring up?",
+              "summary": "This birthday is prompting you to compare your life with earlier expectations."
+            },
+            {
+              "id": "s79-q5",
+              "type": "summary_and_question",
+              "question": "What would a fuller picture include?",
+              "summary": "You can see things that have gone well, yet unfinished milestones hold your attention."
+            }
+          ]
+        },
+        {
+          "id": "s80",
+          "title": "Becoming a caregiver",
+          "scenario": "A friend has asked whether I can help care for their child regularly. I feel honored that they trust me, but I’m not sure I’m ready for a commitment every week.",
+          "questions": [
+            {
+              "id": "s80-q1",
+              "type": "open_ended",
+              "question": "What does their trust mean to you?"
+            },
+            {
+              "id": "s80-q2",
+              "type": "open_ended",
+              "question": "How would a weekly commitment fit into your life?"
+            },
+            {
+              "id": "s80-q3",
+              "type": "open_ended",
+              "question": "What questions would you want to discuss before deciding?"
+            },
+            {
+              "id": "s80-q4",
+              "type": "summary_and_question",
+              "question": "What would help you assess your capacity?",
+              "summary": "You appreciate being asked and are unsure about the regular commitment."
+            },
+            {
+              "id": "s80-q5",
+              "type": "summary_and_question",
+              "question": "How might you communicate both your care and your limits?",
+              "summary": "You want to respond thoughtfully to your friend’s request."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "Community and contribution",
+      "scenarios": [
+        {
+          "id": "s20",
+          "title": "Community and contribution",
+          "scenario": "I’ve been thinking about volunteering in my neighborhood. I like the idea of contributing, but my schedule already feels full. I’m worried I’ll commit to something and then let people down if I can’t keep up.",
+          "questions": [
+            {
+              "id": "s20-q1",
+              "type": "open_ended",
+              "question": "What draws you to volunteering in your neighborhood?"
+            },
+            {
+              "id": "s20-q2",
+              "type": "open_ended",
+              "question": "How much time and energy feel available to you right now?"
+            },
+            {
+              "id": "s20-q3",
+              "type": "open_ended",
+              "question": "What kind of contribution would feel meaningful and sustainable?"
+            },
+            {
+              "id": "s20-q4",
+              "type": "summary_and_question",
+              "question": "How might you honor both?",
+              "summary": "You want to contribute, and you’re mindful of the commitments you already have."
+            },
+            {
+              "id": "s20-q5",
+              "type": "summary_and_question",
+              "question": "What would a comfortable first step look like?",
+              "summary": "You’re concerned about letting people down if you take on too much."
+            }
+          ]
+        },
+        {
+          "id": "s81",
+          "title": "Joining a local group",
+          "scenario": "I’ve been thinking about joining a neighborhood gardening group. I like the idea of meeting people, but I worry everyone already knows one another.",
+          "questions": [
+            {
+              "id": "s81-q1",
+              "type": "open_ended",
+              "question": "What attracts you to the group?"
+            },
+            {
+              "id": "s81-q2",
+              "type": "open_ended",
+              "question": "How do you usually feel when joining an established group?"
+            },
+            {
+              "id": "s81-q3",
+              "type": "open_ended",
+              "question": "What would make a first visit feel comfortable?"
+            },
+            {
+              "id": "s81-q4",
+              "type": "summary_and_question",
+              "question": "What might help you find out?",
+              "summary": "You’re interested in gardening and connection, and you’re unsure how you would fit in."
+            },
+            {
+              "id": "s81-q5",
+              "type": "summary_and_question",
+              "question": "How would you like to approach meeting them?",
+              "summary": "You imagine the other members already know one another."
+            }
+          ]
+        },
+        {
+          "id": "s82",
+          "title": "Helping at an event",
+          "scenario": "A community event needs volunteers, and I’d like to help. The organizers haven’t said how much time they need, so I’m hesitant to offer.",
+          "questions": [
+            {
+              "id": "s82-q1",
+              "type": "open_ended",
+              "question": "What appeals to you about the event?"
+            },
+            {
+              "id": "s82-q2",
+              "type": "open_ended",
+              "question": "How much time could you comfortably give?"
+            },
+            {
+              "id": "s82-q3",
+              "type": "open_ended",
+              "question": "What would you want to know before committing?"
+            },
+            {
+              "id": "s82-q4",
+              "type": "summary_and_question",
+              "question": "How might you ask for that information?",
+              "summary": "You want to contribute but need more clarity about the time involved."
+            },
+            {
+              "id": "s82-q5",
+              "type": "summary_and_question",
+              "question": "What kind of role might suit you?",
+              "summary": "You’re considering an offer of help while protecting your available time."
+            }
+          ]
+        },
+        {
+          "id": "s83",
+          "title": "A disagreement in a group",
+          "scenario": "I’m part of a community group, and two members disagree about what we should prioritize. I’m finding it uncomfortable and have started skipping meetings.",
+          "questions": [
+            {
+              "id": "s83-q1",
+              "type": "open_ended",
+              "question": "What has the disagreement been like for you?"
+            },
+            {
+              "id": "s83-q2",
+              "type": "open_ended",
+              "question": "How has it affected your connection to the group?"
+            },
+            {
+              "id": "s83-q3",
+              "type": "open_ended",
+              "question": "What would help you feel comfortable participating again?"
+            },
+            {
+              "id": "s83-q4",
+              "type": "summary_and_question",
+              "question": "What do you need from the group?",
+              "summary": "The disagreement has made meetings uncomfortable enough that you’ve stepped back."
+            },
+            {
+              "id": "s83-q5",
+              "type": "summary_and_question",
+              "question": "How might you choose how to participate?",
+              "summary": "You value being involved but feel uneasy about the conflict."
+            }
+          ]
+        },
+        {
+          "id": "s84",
+          "title": "Welcoming a neighbor",
+          "scenario": "A new neighbor moved in recently, and I’d like to introduce myself. I don’t want to intrude, so I keep waiting for the perfect moment.",
+          "questions": [
+            {
+              "id": "s84-q1",
+              "type": "open_ended",
+              "question": "What makes you want to welcome them?"
+            },
+            {
+              "id": "s84-q2",
+              "type": "open_ended",
+              "question": "How would you like the introduction to feel?"
+            },
+            {
+              "id": "s84-q3",
+              "type": "open_ended",
+              "question": "What simple opportunities have you noticed?"
+            },
+            {
+              "id": "s84-q4",
+              "type": "summary_and_question",
+              "question": "What might a low-pressure introduction look like?",
+              "summary": "You’d like to be welcoming while respecting your neighbor’s space."
+            },
+            {
+              "id": "s84-q5",
+              "type": "summary_and_question",
+              "question": "What would feel like a good enough moment?",
+              "summary": "Waiting for the perfect moment has kept you from saying hello."
+            }
+          ]
+        },
+        {
+          "id": "s85",
+          "title": "Sharing a skill",
+          "scenario": "I know how to repair bicycles, and someone suggested I teach others. I like the idea, but I’ve never taught anyone and don’t know where to begin.",
+          "questions": [
+            {
+              "id": "s85-q1",
+              "type": "open_ended",
+              "question": "What do you enjoy about repairing bicycles?"
+            },
+            {
+              "id": "s85-q2",
+              "type": "open_ended",
+              "question": "How would you like people to feel when learning from you?"
+            },
+            {
+              "id": "s85-q3",
+              "type": "open_ended",
+              "question": "What would be a manageable way to try teaching?"
+            },
+            {
+              "id": "s85-q4",
+              "type": "summary_and_question",
+              "question": "What would you like to experiment with?",
+              "summary": "You’re interested in sharing a skill, even though teaching would be new to you."
+            },
+            {
+              "id": "s85-q5",
+              "type": "summary_and_question",
+              "question": "What might a small first session include?",
+              "summary": "You’re unsure where to begin turning your knowledge into a session."
+            }
+          ]
+        },
+        {
+          "id": "s86",
+          "title": "Feeling unheard locally",
+          "scenario": "I raised a concern about a local park at a community meeting, but the conversation moved on quickly. I care about the issue and wonder whether speaking up made any difference.",
+          "questions": [
+            {
+              "id": "s86-q1",
+              "type": "open_ended",
+              "question": "What matters to you about the park?"
+            },
+            {
+              "id": "s86-q2",
+              "type": "open_ended",
+              "question": "How did you feel when the conversation moved on?"
+            },
+            {
+              "id": "s86-q3",
+              "type": "open_ended",
+              "question": "What outcome would you like to work toward?"
+            },
+            {
+              "id": "s86-q4",
+              "type": "summary_and_question",
+              "question": "What would help you feel your concern was understood?",
+              "summary": "You spoke up about something important to you but didn’t feel heard."
+            },
+            {
+              "id": "s86-q5",
+              "type": "summary_and_question",
+              "question": "What options do you see for following up?",
+              "summary": "You’re uncertain whether raising the issue made a difference."
+            }
+          ]
+        },
+        {
+          "id": "s87",
+          "title": "A community commitment",
+          "scenario": "I agreed to organize a regular neighborhood gathering, and people seem to enjoy it. I’m starting to feel tired of always being the person who makes it happen.",
+          "questions": [
+            {
+              "id": "s87-q1",
+              "type": "open_ended",
+              "question": "What do you enjoy about the gatherings?"
+            },
+            {
+              "id": "s87-q2",
+              "type": "open_ended",
+              "question": "How does organizing them affect your time and energy?"
+            },
+            {
+              "id": "s87-q3",
+              "type": "open_ended",
+              "question": "What support would make the role more manageable?"
+            },
+            {
+              "id": "s87-q4",
+              "type": "summary_and_question",
+              "question": "How would you like that responsibility to change?",
+              "summary": "The gatherings matter to you, and carrying the organizing alone is tiring."
+            },
+            {
+              "id": "s87-q5",
+              "type": "summary_and_question",
+              "question": "Who might you invite into the planning?",
+              "summary": "You’ve created something people enjoy, but the current arrangement feels heavy."
+            }
+          ]
+        },
+        {
+          "id": "s88",
+          "title": "Finding a place to belong",
+          "scenario": "I’ve tried a few local clubs, but I haven’t found one where I feel at ease. I’m starting to wonder whether I should keep looking or take a break.",
+          "questions": [
+            {
+              "id": "s88-q1",
+              "type": "open_ended",
+              "question": "What have you enjoyed about the clubs you tried?"
+            },
+            {
+              "id": "s88-q2",
+              "type": "open_ended",
+              "question": "How do you recognize a place where you feel at ease?"
+            },
+            {
+              "id": "s88-q3",
+              "type": "open_ended",
+              "question": "What would taking a break or continuing each offer you?"
+            },
+            {
+              "id": "s88-q4",
+              "type": "summary_and_question",
+              "question": "What have you learned about what you’re looking for?",
+              "summary": "You’ve made several attempts to connect, but none has felt quite right yet."
+            },
+            {
+              "id": "s88-q5",
+              "type": "summary_and_question",
+              "question": "What would feel supportive right now?",
+              "summary": "You’re deciding whether to keep exploring or pause for a while."
+            }
+          ]
+        },
+        {
+          "id": "s89",
+          "title": "An invitation to lead",
+          "scenario": "People in my local group asked me to take on a leadership role. I care about the group, but I’m unsure whether I have the energy and experience for it.",
+          "questions": [
+            {
+              "id": "s89-q1",
+              "type": "open_ended",
+              "question": "What interests you about the role?"
+            },
+            {
+              "id": "s89-q2",
+              "type": "open_ended",
+              "question": "What responsibilities are you concerned about?"
+            },
+            {
+              "id": "s89-q3",
+              "type": "open_ended",
+              "question": "What support would you need to feel comfortable deciding?"
+            },
+            {
+              "id": "s89-q4",
+              "type": "summary_and_question",
+              "question": "What would you need to know before answering?",
+              "summary": "Being asked shows the group trusts you, and you’re considering your capacity."
+            },
+            {
+              "id": "s89-q5",
+              "type": "summary_and_question",
+              "question": "What other ways of contributing might also fit?",
+              "summary": "You care about the group but feel uncertain about leading it."
+            }
+          ]
+        },
+        {
+          "id": "s90",
+          "title": "Giving and receiving help",
+          "scenario": "I’m comfortable helping people in my neighborhood, but when I need something I hesitate to ask. I don’t want others to think I’m taking advantage of their kindness.",
+          "questions": [
+            {
+              "id": "s90-q1",
+              "type": "open_ended",
+              "question": "What do you enjoy about helping your neighbors?"
+            },
+            {
+              "id": "s90-q2",
+              "type": "open_ended",
+              "question": "How do you feel when someone asks you for help?"
+            },
+            {
+              "id": "s90-q3",
+              "type": "open_ended",
+              "question": "What makes receiving help feel different from giving it?"
+            },
+            {
+              "id": "s90-q4",
+              "type": "summary_and_question",
+              "question": "What do you notice about that difference?",
+              "summary": "Helping feels comfortable, while asking others brings concern about imposing."
+            },
+            {
+              "id": "s90-q5",
+              "type": "summary_and_question",
+              "question": "How might you approach a small request?",
+              "summary": "You value mutual kindness but hesitate to receive it yourself."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
