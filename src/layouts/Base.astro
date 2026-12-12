@@ -60,6 +60,15 @@ const prod = import.meta.env.PROD;
         window.shouldShow = function (key) {
           return !localStorage.getItem(key + "Hidden") && !sessionStorage.getItem(key + "Seen");
         };
+        window.progress = {
+          read: function () {
+            var data = JSON.parse(localStorage.getItem("progress") || "{}");
+            return { done: data.done || [], revealed: data.revealed || {}, last: data.last || null };
+          },
+          write: function (data) {
+            localStorage.setItem("progress", JSON.stringify(data));
+          },
+        };
         window.markSeen = function (key, forever) {
           sessionStorage.setItem(key + "Seen", "1");
           if (forever) localStorage.setItem(key + "Hidden", "1");
@@ -100,6 +109,11 @@ const prod = import.meta.env.PROD;
         var el = event.target.closest("[data-random]");
         if (!el) return;
         var ids = JSON.parse(el.dataset.random);
+        var done = window.progress.read().done;
+        var fresh = ids.filter(function (candidate) {
+          return done.indexOf(candidate) === -1;
+        });
+        if (fresh.length) ids = fresh;
         var id = ids[Math.floor(Math.random() * ids.length)];
         location.href = base + "/practice/" + id + "/";
       });

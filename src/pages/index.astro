@@ -4,6 +4,11 @@ import Chevron from "../components/Chevron.astro";
 import { allScenarios } from "../lib/scenarios";
 
 const allIds = JSON.stringify(allScenarios.map((s) => s.scenario.id));
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const titles = Object.fromEntries(
+  allScenarios.map((s) => [s.scenario.id, { title: s.scenario.title, count: s.scenario.questions.length }]),
+);
+const total = allScenarios.length;
 ---
 
 <Base title="Practice" tab="practice" large>
@@ -12,7 +17,14 @@ const allIds = JSON.stringify(allScenarios.map((s) => s.scenario.id));
     then reveal example questions one at a time.
   </p>
 
+  <a class="continue group" hidden>
+    <span class="continue-label">Continue</span>
+    <span class="continue-title"></span>
+    <span class="continue-detail"></span>
+  </a>
+
   <button class="filled-button" data-random={allIds}>Start a random scenario</button>
+  <p class="section-footer overall" hidden></p>
 
   <h2 class="section-header">How it works</h2>
   <ol class="group steps">
@@ -30,11 +42,59 @@ const allIds = JSON.stringify(allScenarios.map((s) => s.scenario.id));
       </a>
     </li>
   </ul>
+
+  <script is:inline define:vars={{ base, titles, total }}>
+    (function () {
+      var data = window.progress.read();
+      if (data.done.length) {
+        var overall = document.querySelector(".overall");
+        overall.textContent = data.done.length + " of " + total + " scenarios done";
+        overall.hidden = false;
+      }
+      if (!data.last || !titles[data.last.id]) return;
+      var link = document.querySelector(".continue");
+      var revealed = (data.revealed[data.last.id] || []).length;
+      link.href = base + "/practice/" + data.last.id + "/";
+      link.querySelector(".continue-title").textContent = titles[data.last.id].title;
+      link.querySelector(".continue-detail").textContent =
+        data.done.indexOf(data.last.id) !== -1 ? "Done" : revealed + " of " + titles[data.last.id].count + " examples revealed";
+      link.hidden = false;
+    })();
+  </script>
 </Base>
 
 <style>
   .intro {
     margin: 0 0 20px;
+    color: var(--label-2);
+  }
+
+  .continue {
+    display: block;
+    margin-bottom: 12px;
+    padding: 12px 16px;
+    color: var(--label);
+  }
+
+  .continue:active {
+    background: var(--pressed);
+  }
+
+  .continue-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--tint);
+  }
+
+  .continue-title {
+    display: block;
+    font-weight: 600;
+  }
+
+  .continue-detail {
+    font-size: 13px;
     color: var(--label-2);
   }
 

@@ -205,6 +205,10 @@ a {
   color: var(--tint);
 }
 
+.row.destructive {
+  color: #ff3b30;
+}
+
 .chevron {
   flex: none;
   width: 8px;

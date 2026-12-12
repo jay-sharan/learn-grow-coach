@@ -26,17 +26,47 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
     </li>
   </ul>
 
-  <h2 class="section-header">{theme.scenarios.length} scenarios</h2>
+  <h2 class="section-header theme-count" data-total={theme.scenarios.length}>{theme.scenarios.length} scenarios</h2>
   <ul class="group">
     {
       theme.scenarios.map((scenario) => (
         <li>
-          <a class="row" href={`${base}/practice/${scenario.id}/`}>
+          <a class="row" href={`${base}/practice/${scenario.id}/`} data-id={scenario.id}>
             <span class="title">{scenario.title}</span>
+            <svg class="done-tick" viewBox="0 0 16 13" aria-label="Done" hidden>
+              <path d="M1.5 7 6 11.5 14.5 1.5" />
+            </svg>
             <Chevron />
           </a>
         </li>
       ))
     }
   </ul>
+
+  <script is:inline>
+    (function () {
+      var done = window.progress.read().done;
+      var count = 0;
+      document.querySelectorAll("[data-id]").forEach(function (row) {
+        if (done.indexOf(row.dataset.id) === -1) return;
+        row.querySelector(".done-tick").hidden = false;
+        count++;
+      });
+      var header = document.querySelector(".theme-count");
+      if (count) header.textContent = header.dataset.total + " scenarios · " + count + " done";
+    })();
+  </script>
 </Base>
+
+<style>
+  .done-tick {
+    flex: none;
+    width: 14px;
+    height: 12px;
+    fill: none;
+    stroke: var(--tint);
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+</style>

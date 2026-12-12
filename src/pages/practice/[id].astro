@@ -95,38 +95,75 @@ const total = scenario.questions.length;
         next.disabled = current === cards.length - 1;
       }
 
+      var scenarioId = document.querySelector(".favourite").dataset.id;
+      var saveTimer = null;
+
+      function revealedIndexes() {
+        var list = [];
+        cards.forEach(function (card, i) {
+          if (card.querySelector(".cover").hidden) list.push(i);
+        });
+        return list;
+      }
+
+      function save() {
+        var data = window.progress.read();
+        var revealed = revealedIndexes();
+        if (revealed.length) data.revealed[scenarioId] = revealed;
+        if (revealed.length === cards.length && data.done.indexOf(scenarioId) === -1) data.done.push(scenarioId);
+        data.last = { id: scenarioId, card: current };
+        window.progress.write(data);
+      }
+
+      function reveal(card) {
+        card.querySelector(".cover").hidden = true;
+        card.querySelector(".answer").hidden = false;
+      }
+
       cards.forEach(function (card) {
         card.querySelector(".cover").addEventListener("click", function () {
-          this.hidden = true;
-          card.querySelector(".answer").hidden = false;
+          reveal(card);
+          save();
         });
       });
+
+      var stored = window.progress.read();
+      (stored.revealed[scenarioId] || []).forEach(function (i) {
+        if (cards[i]) reveal(cards[i]);
+      });
+      if (stored.last && stored.last.id === scenarioId && cards[stored.last.card]) {
+        track.scrollLeft = cards[stored.last.card].offsetLeft - track.offsetLeft;
+      }
       prev.addEventListener("click", function () {
         goTo(Math.max(current - 1, 0));
       });
       next.addEventListener("click", function () {
         goTo(Math.min(current + 1, cards.length - 1));
       });
-      track.addEventListener("scroll", update, { passive: true });
-
-    var favourite = document.querySelector(".favourite");
-    var id = favourite.dataset.id;
-    function favourites() {
-      return JSON.parse(localStorage.getItem("favourites") || "[]");
-    }
-    function syncFavourite() {
-      favourite.setAttribute("aria-pressed", String(favourites().indexOf(id) !== -1));
-    }
-    favourite.addEventListener("click", function () {
-      var list = favourites();
-      var index = list.indexOf(id);
-      if (index === -1) list.unshift(id);
-      else list.splice(index, 1);
-      localStorage.setItem("favourites", JSON.stringify(list));
-      syncFavourite();
-    });
-    syncFavourite();
+      track.addEventListener("scroll", function () {
+        update();
+        clearTimeout(saveTimer);
+        saveTimer = setTimeout(save, 200);
+      }, { passive: true });
       update();
+      save();
+
+      var favourite = document.querySelector(".favourite");
+      function favourites() {
+        return JSON.parse(localStorage.getItem("favourites") || "[]");
+      }
+      function syncFavourite() {
+        favourite.setAttribute("aria-pressed", String(favourites().indexOf(scenarioId) !== -1));
+      }
+      favourite.addEventListener("click", function () {
+        var list = favourites();
+        var index = list.indexOf(scenarioId);
+        if (index === -1) list.unshift(scenarioId);
+        else list.splice(index, 1);
+        localStorage.setItem("favourites", JSON.stringify(list));
+        syncFavourite();
+      });
+      syncFavourite();
     })();
   </script>
 </Base>

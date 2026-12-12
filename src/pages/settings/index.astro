@@ -38,6 +38,11 @@ const modes = [
         <span class="title">Install the app</span>
       </button>
     </li>
+    <li>
+      <button class="row destructive reset-progress">
+        <span class="title">Reset progress</span>
+      </button>
+    </li>
   </ul>
 
   <h2 class="section-header">About</h2>
@@ -71,6 +76,11 @@ const modes = [
           window.applyMode();
           sync();
         });
+      });
+      document.querySelector(".reset-progress").addEventListener("click", function () {
+        if (confirm("Reset progress? Done scenarios and your place will be cleared. Favourites stay.")) {
+          localStorage.removeItem("progress");
+        }
       });
       sync();
     })();

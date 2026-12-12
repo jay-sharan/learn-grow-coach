@@ -1,7 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Chevron from "../../components/Chevron.astro";
-import { themes } from "../../lib/scenarios";
+import { themes, idsByTheme } from "../../lib/scenarios";
 ---
 
 <Base title="Themes" tab="themes" large>
@@ -11,11 +11,26 @@ import { themes } from "../../lib/scenarios";
         <li>
           <a class="row" href={`${theme.slug}/`}>
             <span class="title">{theme.name}</span>
-            <span class="detail">{theme.scenarios.length}</span>
+            <span class="detail" data-ids={JSON.stringify(idsByTheme[theme.slug])}>
+              {theme.scenarios.length}
+            </span>
             <Chevron />
           </a>
         </li>
       ))
     }
   </ul>
+
+  <script is:inline>
+    (function () {
+      var done = window.progress.read().done;
+      document.querySelectorAll("[data-ids]").forEach(function (el) {
+        var ids = JSON.parse(el.dataset.ids);
+        var count = ids.filter(function (id) {
+          return done.indexOf(id) !== -1;
+        }).length;
+        if (count) el.textContent = count + " of " + ids.length;
+      });
+    })();
+  </script>
 </Base>
