@@ -1,0 +1,81 @@
+---
+import { disclaimer } from "../lib/disclaimer";
+---
+
+<dialog class="disclaimer" aria-labelledby="disclaimer-title">
+  <h2 id="disclaimer-title" tabindex="-1" autofocus>Before you start</h2>
+  {disclaimer.map((paragraph) => <p>{paragraph}</p>)}
+  <label class="dont-show">
+    <input type="checkbox" />
+    <span>Don’t show again</span>
+  </label>
+  <button class="filled-button accept">I understand</button>
+</dialog>
+
+<script is:inline>
+  (function () {
+    var dialog = document.querySelector(".disclaimer");
+    var done = function () {};
+    dialog.addEventListener("cancel", function (event) {
+      event.preventDefault();
+    });
+    dialog.querySelector(".accept").addEventListener("click", function () {
+      window.markSeen("disclaimer", dialog.querySelector("input").checked);
+      dialog.close();
+      done();
+    });
+    window.introSteps.push(function (next) {
+      if (!window.shouldShow("disclaimer")) return next();
+      done = next;
+      dialog.showModal();
+    });
+  })();
+</script>
+
+<style>
+  .disclaimer {
+    width: min(340px, calc(100vw - 48px));
+    padding: 20px 16px 16px;
+    color: var(--label);
+    background: var(--cell);
+    border: 0;
+    border-radius: 14px;
+    text-align: center;
+  }
+
+  .disclaimer::backdrop {
+    background: rgba(0, 0, 0, 0.4);
+  }
+
+  h2 {
+    margin: 0 0 8px;
+    font-size: 17px;
+    font-weight: 600;
+  }
+
+  p {
+    margin: 0 0 10px;
+    font-size: 14px;
+    line-height: 1.4;
+    color: var(--label-2);
+  }
+
+  .dont-show {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    font-size: 15px;
+  }
+
+  .dont-show input {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--tint);
+  }
+
+  .accept {
+    margin-top: 6px;
+  }
+</style>

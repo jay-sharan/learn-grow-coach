@@ -1,0 +1,502 @@
+---
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+
+const guides = {
+  ios: [
+    "Tap the Share button in Safari’s toolbar.",
+    "Scroll down and tap “Add to Home Screen”.",
+    "Tap “Add”. The app appears on your Home Screen.",
+  ],
+  other: [
+    "Open your browser’s menu.",
+    "Tap “Install app” or “Add to Home screen”.",
+    "Tap “Install”. The app appears with your other apps.",
+  ],
+};
+---
+
+<dialog class="install" aria-labelledby="install-title">
+  <h2 id="install-title" tabindex="-1" autofocus>Install the app</h2>
+  <p class="lead">Open it from your Home Screen, full screen and offline.</p>
+
+  <div class="stage" data-platform="ios" aria-hidden="true">
+    <div class="phone">
+      <div class="scene ios s1">
+        <div class="screen-lines"><span></span><span></span><span></span></div>
+        <div class="toolbar">
+          <span class="glyph">‹</span><span class="glyph">›</span>
+          <span class="glyph target share">
+            <svg viewBox="0 0 24 24"><path d="M12 15V3M8 7l4-4 4 4M6 11H5v10h14V11h-1" /></svg>
+          </span>
+          <span class="glyph">▢</span><span class="glyph">⧉</span>
+        </div>
+      </div>
+      <div class="scene ios s2">
+        <div class="sheet">
+          <div class="sheet-row">Copy</div>
+          <div class="sheet-row">Add Bookmark</div>
+          <div class="sheet-row target">Add to Home Screen <span class="plus">⊞</span></div>
+        </div>
+      </div>
+      <div class="scene ios s3">
+        <div class="add-bar"><span>Cancel</span><b>Add to Home Screen</b><span class="target">Add</span></div>
+        <div class="add-preview">
+          <img src={`${base}/icon.svg`} alt="" />
+          <span>Learn, Grow &amp; Coach</span>
+        </div>
+      </div>
+
+      <div class="scene other s1">
+        <div class="address"><span class="url">learn-grow-coach</span><span class="target dots">⋮</span></div>
+        <div class="screen-lines"><span></span><span></span><span></span></div>
+      </div>
+      <div class="scene other s2">
+        <div class="address"><span class="url">learn-grow-coach</span><span class="dots">⋮</span></div>
+        <div class="menu">
+          <div>New tab</div>
+          <div>Bookmarks</div>
+          <div class="target">Install app</div>
+          <div>Settings</div>
+        </div>
+      </div>
+      <div class="scene other s3">
+        <div class="confirm">
+          <img src={`${base}/icon.svg`} alt="" />
+          <b>Install app?</b>
+          <span>Learn, Grow &amp; Coach</span>
+          <div class="confirm-actions"><span>Cancel</span><span class="target">Install</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <ol class="steps">
+    {
+      guides.ios.map((text, index) => (
+        <li class="step" data-platform="ios" data-step={index + 1}>
+          {text}
+        </li>
+      ))
+    }
+    {
+      guides.other.map((text, index) => (
+        <li class="step" data-platform="other" data-step={index + 1}>
+          {text}
+        </li>
+      ))
+    }
+  </ol>
+
+  <button class="filled-button install-now" hidden>Install now</button>
+  <label class="dont-show">
+    <input type="checkbox" />
+    <span>Don’t show again</span>
+  </label>
+  <button class="tinted-button close-guide">Not now</button>
+</dialog>
+
+<script is:inline>
+  (function () {
+    var dialog = document.querySelector(".install");
+    var stage = dialog.querySelector(".stage");
+    var installNow = dialog.querySelector(".install-now");
+    var checkbox = dialog.querySelector(".dont-show");
+    var ua = navigator.userAgent;
+    var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    var platform = ios ? "ios" : "other";
+    var standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+    var deferred = null;
+    var timer = null;
+    var done = function () {};
+    var step = 1;
+
+    stage.dataset.platform = platform;
+    dialog.querySelectorAll(".step").forEach(function (item) {
+      item.hidden = item.dataset.platform !== platform;
+    });
+
+    function show(n) {
+      step = n;
+      stage.dataset.step = String(n);
+      dialog.querySelectorAll(".step").forEach(function (item) {
+        item.classList.toggle("current", item.dataset.step === String(n));
+      });
+    }
+
+    function open(forced) {
+      checkbox.hidden = !!forced;
+      show(1);
+      timer = setInterval(function () {
+        show((step % 3) + 1);
+      }, 2600);
+      dialog.showModal();
+    }
+
+    function close() {
+      clearInterval(timer);
+      if (!checkbox.hidden) window.markSeen("installGuide", checkbox.querySelector("input").checked);
+      dialog.close();
+      done();
+      done = function () {};
+    }
+
+    window.addEventListener("beforeinstallprompt", function (event) {
+      event.preventDefault();
+      deferred = event;
+      installNow.hidden = false;
+    });
+
+    installNow.addEventListener("click", function () {
+      if (!deferred) return;
+      deferred.prompt();
+      deferred.userChoice.then(function (choice) {
+        deferred = null;
+        installNow.hidden = true;
+        if (choice.outcome === "accepted") close();
+      });
+    });
+
+    dialog.querySelector(".close-guide").addEventListener("click", close);
+    dialog.addEventListener("cancel", function (event) {
+      event.preventDefault();
+      close();
+    });
+
+    window.showInstallGuide = function () {
+      open(true);
+    };
+
+    window.introSteps.push(function (next) {
+      if (standalone || !window.shouldShow("installGuide")) return next();
+      done = next;
+      open(false);
+    });
+  })();
+</script>
+
+<style>
+  .install {
+    width: min(360px, calc(100vw - 32px));
+    padding: 20px 16px 12px;
+    color: var(--label);
+    background: var(--cell);
+    border: 0;
+    border-radius: 14px;
+    text-align: center;
+  }
+
+  .install::backdrop {
+    background: rgba(0, 0, 0, 0.4);
+  }
+
+  h2 {
+    margin: 0 0 4px;
+    font-size: 17px;
+    font-weight: 600;
+  }
+
+  .lead {
+    margin: 0 0 14px;
+    font-size: 14px;
+    color: var(--label-2);
+  }
+
+  .stage {
+    display: flex;
+    justify-content: center;
+    padding: 12px 0;
+    background: var(--bg);
+    border-radius: 12px;
+  }
+
+  .phone {
+    position: relative;
+    width: 168px;
+    height: 200px;
+    overflow: hidden;
+    background: var(--cell);
+    border: 6px solid var(--label);
+    border-radius: 24px;
+    font-size: 11px;
+    text-align: left;
+  }
+
+  .scene {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 0.35s;
+  }
+
+  .stage[data-platform="ios"][data-step="1"] .ios.s1,
+  .stage[data-platform="ios"][data-step="2"] .ios.s2,
+  .stage[data-platform="ios"][data-step="3"] .ios.s3,
+  .stage[data-platform="other"][data-step="1"] .other.s1,
+  .stage[data-platform="other"][data-step="2"] .other.s2,
+  .stage[data-platform="other"][data-step="3"] .other.s3 {
+    opacity: 1;
+  }
+
+  .target {
+    position: relative;
+    color: var(--tint);
+    font-weight: 600;
+  }
+
+  .stage[data-step] .scene .target::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 30px;
+    height: 30px;
+    margin: -15px 0 0 -15px;
+    border-radius: 50%;
+    background: var(--tint);
+    opacity: 0;
+    animation: tap 1.3s 0.6s ease-out infinite;
+  }
+
+  .screen-lines {
+    padding: 16px 12px;
+  }
+
+  .screen-lines span {
+    display: block;
+    height: 8px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    background: var(--fill);
+  }
+
+  .screen-lines span:nth-child(2) {
+    width: 70%;
+  }
+
+  .toolbar {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 36px;
+    border-top: 0.5px solid var(--separator);
+    color: var(--tint);
+  }
+
+  .glyph {
+    display: grid;
+    place-items: center;
+    width: 22px;
+    height: 22px;
+    font-size: 14px;
+  }
+
+  .share svg {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .sheet {
+    position: absolute;
+    left: 6px;
+    right: 6px;
+    bottom: 6px;
+    padding: 4px 0;
+    background: var(--bg);
+    border-radius: 10px;
+  }
+
+  .stage[data-step="2"] .sheet,
+  .stage[data-step="2"] .menu {
+    animation: rise 0.4s ease-out;
+  }
+
+  .sheet-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 10px;
+    color: var(--label);
+  }
+
+  .sheet-row + .sheet-row {
+    border-top: 0.5px solid var(--separator);
+  }
+
+  .sheet-row.target {
+    color: var(--label);
+  }
+
+  .add-bar {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 8px;
+    font-size: 9px;
+    color: var(--tint);
+    border-bottom: 0.5px solid var(--separator);
+  }
+
+  .add-bar b {
+    color: var(--label);
+  }
+
+  .add-preview {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 10px;
+  }
+
+  .add-preview img,
+  .confirm img {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+  }
+
+  .address {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px;
+    border-bottom: 0.5px solid var(--separator);
+  }
+
+  .url {
+    flex: 1;
+    padding: 4px 8px;
+    border-radius: 10px;
+    background: var(--fill);
+    color: var(--label-2);
+  }
+
+  .dots {
+    width: 18px;
+    text-align: center;
+    font-size: 15px;
+  }
+
+  .menu {
+    position: absolute;
+    top: 30px;
+    right: 6px;
+    width: 110px;
+    padding: 4px 0;
+    background: var(--bg);
+    border-radius: 6px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+  }
+
+  .menu div {
+    padding: 7px 10px;
+  }
+
+  .confirm {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    margin: 36px 10px 0;
+    padding: 12px;
+    background: var(--bg);
+    border-radius: 12px;
+    text-align: center;
+  }
+
+  .confirm span {
+    color: var(--label-2);
+  }
+
+  .confirm-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 14px;
+    width: 100%;
+    margin-top: 6px;
+  }
+
+  .confirm-actions span:first-child {
+    color: var(--tint);
+  }
+
+  .steps {
+    list-style: none;
+    margin: 14px 0 12px;
+    padding: 0;
+    min-height: 44px;
+    display: grid;
+  }
+
+  .step {
+    grid-area: 1 / 1;
+    font-size: 15px;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .step.current {
+    opacity: 1;
+  }
+
+  .step::before {
+    content: "Step " attr(data-step) " · ";
+    color: var(--tint);
+    font-weight: 600;
+  }
+
+  .install-now {
+    margin-bottom: 4px;
+  }
+
+  .dont-show {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    font-size: 15px;
+  }
+
+  .dont-show input {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--tint);
+  }
+
+  .close-guide {
+    width: 100%;
+  }
+
+  @keyframes tap {
+    0% {
+      transform: scale(0.4);
+      opacity: 0.45;
+    }
+    100% {
+      transform: scale(1.6);
+      opacity: 0;
+    }
+  }
+
+  @keyframes rise {
+    from {
+      transform: translateY(24px);
+      opacity: 0;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .stage[data-step] .scene .target::after,
+    .stage[data-step="2"] .sheet,
+    .stage[data-step="2"] .menu {
+      animation: none;
+    }
+  }
+</style>

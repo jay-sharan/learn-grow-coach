@@ -1,0 +1,313 @@
+---
+import Base from "../../layouts/Base.astro";
+import { allScenarios, idsByTheme, type Scenario, type Theme } from "../../lib/scenarios";
+
+export function getStaticPaths() {
+  return allScenarios.map(({ theme, scenario }) => ({
+    params: { id: scenario.id },
+    props: { theme, scenario },
+  }));
+}
+
+interface Props {
+  theme: Theme;
+  scenario: Scenario;
+}
+
+const { theme, scenario } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const themeIds = idsByTheme[theme.slug].filter((id) => id !== scenario.id);
+const otherIds = allScenarios.map((s) => s.scenario.id).filter((id) => id !== scenario.id);
+const total = scenario.questions.length;
+---
+
+<Base title={scenario.title} tab="practice" back={`${base}/themes/${theme.slug}/`}>
+  <button slot="nav-right" class="icon-button favourite" aria-pressed="false" aria-label="Favourite" data-id={scenario.id}>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z" />
+    </svg>
+  </button>
+
+  <p class="eyebrow">{theme.name}</p>
+  <h1 class="page-title">{scenario.title}</h1>
+
+  <blockquote class="group cell quote">{scenario.scenario}</blockquote>
+  <p class="section-footer">What would you ask next? Decide, then tap a card to compare.</p>
+
+  <h2 class="section-header">Examples</h2>
+  <div class="pager">
+    <ol class="track" aria-label="Example questions">
+      {
+        scenario.questions.map((q, index) => (
+          <li class="card" aria-label={`Example ${index + 1} of ${total}`}>
+            <button class="cover" aria-label={`Reveal example ${index + 1}`}>
+              <span class="cover-number">Example {index + 1}</span>
+              <span class="cover-hint">Tap to reveal</span>
+            </button>
+            <div class="answer" hidden>
+              {q.summary && <p class="summary">{q.summary}</p>}
+              <p class="question">{q.question}</p>
+            </div>
+          </li>
+        ))
+      }
+    </ol>
+    <div class="pager-controls">
+      <button class="arrow prev" aria-label="Previous example">
+        <svg viewBox="0 0 12 20" aria-hidden="true"><path d="M10 2 2 10l8 8" /></svg>
+      </button>
+      <div class="dots" aria-hidden="true">
+        {scenario.questions.map(() => <span class="dot" />)}
+      </div>
+      <span class="position">1 of {total}</span>
+      <button class="arrow next" aria-label="Next example">
+        <svg viewBox="0 0 12 20" aria-hidden="true"><path d="M2 2l8 8-8 8" /></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="button-pair more">
+    <button class="tinted-button" data-random={JSON.stringify(themeIds)}>More like this</button>
+    <button class="tinted-button" data-random={JSON.stringify(otherIds)}>Random scenario</button>
+  </div>
+
+  <script is:inline>
+    (function () {
+      var track = document.querySelector(".track");
+      var cards = track.querySelectorAll(".card");
+      var dots = document.querySelectorAll(".dot");
+      var position = document.querySelector(".position");
+      var prev = document.querySelector(".prev");
+      var next = document.querySelector(".next");
+      var current = 0;
+
+      function goTo(index) {
+        track.scrollTo({ left: cards[index].offsetLeft - track.offsetLeft, behavior: "smooth" });
+      }
+
+      function update() {
+        current = Math.round(track.scrollLeft / track.clientWidth);
+        dots.forEach(function (dot, i) {
+          dot.classList.toggle("on", i === current);
+        });
+        position.textContent = current + 1 + " of " + cards.length;
+        prev.disabled = current === 0;
+        next.disabled = current === cards.length - 1;
+      }
+
+      cards.forEach(function (card) {
+        card.querySelector(".cover").addEventListener("click", function () {
+          this.hidden = true;
+          card.querySelector(".answer").hidden = false;
+        });
+      });
+      prev.addEventListener("click", function () {
+        goTo(Math.max(current - 1, 0));
+      });
+      next.addEventListener("click", function () {
+        goTo(Math.min(current + 1, cards.length - 1));
+      });
+      track.addEventListener("scroll", update, { passive: true });
+
+    var favourite = document.querySelector(".favourite");
+    var id = favourite.dataset.id;
+    function favourites() {
+      return JSON.parse(localStorage.getItem("favourites") || "[]");
+    }
+    function syncFavourite() {
+      favourite.setAttribute("aria-pressed", String(favourites().indexOf(id) !== -1));
+    }
+    favourite.addEventListener("click", function () {
+      var list = favourites();
+      var index = list.indexOf(id);
+      if (index === -1) list.unshift(id);
+      else list.splice(index, 1);
+      localStorage.setItem("favourites", JSON.stringify(list));
+      syncFavourite();
+    });
+    syncFavourite();
+      update();
+    })();
+  </script>
+</Base>
+
+<style>
+  .eyebrow {
+    margin: 16px 0 0;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--label-2);
+  }
+
+  .page-title {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 2px 0 16px;
+  }
+
+  .quote {
+    margin: 0;
+    padding: 16px;
+    font-size: 19px;
+    line-height: 1.45;
+  }
+
+  .track {
+    display: flex;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+  }
+
+  .track::-webkit-scrollbar {
+    display: none;
+  }
+
+  .card {
+    flex: 0 0 100%;
+    height: 184px;
+    scroll-snap-align: start;
+    background: var(--cell);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .cover {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    font: inherit;
+    color: var(--label);
+    background: var(--cell);
+    border: 0;
+    cursor: pointer;
+  }
+
+  .cover:active {
+    background: var(--pressed);
+  }
+
+  .cover-number {
+    font-weight: 600;
+  }
+
+  .cover-hint {
+    font-size: 15px;
+    color: var(--tint);
+  }
+
+  .answer {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 16px;
+    overflow-y: auto;
+    animation: appear 0.25s ease-out;
+  }
+
+  .answer p {
+    margin: 0;
+  }
+
+  .summary {
+    color: var(--label-2);
+    font-style: italic;
+    margin-bottom: 8px !important;
+  }
+
+  .question {
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+
+  .pager-controls {
+    display: grid;
+    grid-template-columns: 44px 1fr 44px;
+    grid-template-rows: auto auto;
+    align-items: center;
+    justify-items: center;
+    margin-top: 8px;
+  }
+
+  .arrow {
+    grid-row: 1 / 3;
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    color: var(--tint);
+    background: none;
+    border: 0;
+    cursor: pointer;
+  }
+
+  .arrow:disabled {
+    color: var(--label-3);
+    cursor: default;
+  }
+
+  .arrow svg {
+    width: 12px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .prev {
+    grid-column: 1;
+  }
+
+  .next {
+    grid-column: 3;
+  }
+
+  .dots {
+    grid-column: 2;
+    display: flex;
+    gap: 8px;
+  }
+
+  .dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--label-3);
+  }
+
+  .dot.on {
+    background: var(--tint);
+  }
+
+  .position {
+    grid-column: 2;
+    font-size: 13px;
+    color: var(--label-2);
+  }
+
+  .more {
+    margin-top: 20px;
+  }
+
+  @keyframes appear {
+    from {
+      opacity: 0;
+      transform: translateY(-4px);
+    }
+  }
+</style>

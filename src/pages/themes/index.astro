@@ -1,0 +1,21 @@
+---
+import Base from "../../layouts/Base.astro";
+import Chevron from "../../components/Chevron.astro";
+import { themes } from "../../lib/scenarios";
+---
+
+<Base title="Themes" tab="themes" large>
+  <ul class="group">
+    {
+      themes.map((theme) => (
+        <li>
+          <a class="row" href={`${theme.slug}/`}>
+            <span class="title">{theme.name}</span>
+            <span class="detail">{theme.scenarios.length}</span>
+            <Chevron />
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</Base>

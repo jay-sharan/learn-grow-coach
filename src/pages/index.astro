@@ -1,0 +1,48 @@
+---
+import Base from "../layouts/Base.astro";
+import Chevron from "../components/Chevron.astro";
+import { allScenarios } from "../lib/scenarios";
+
+const allIds = JSON.stringify(allScenarios.map((s) => s.scenario.id));
+---
+
+<Base title="Practice" tab="practice" large>
+  <p class="intro">
+    Read a short situation in the client's own words. Think of the question you would ask next,
+    then reveal example questions one at a time.
+  </p>
+
+  <button class="filled-button" data-random={allIds}>Start a random scenario</button>
+
+  <h2 class="section-header">How it works</h2>
+  <ol class="group steps">
+    <li class="cell"><strong>Read</strong> the situation slowly, as if the client just said it.</li>
+    <li class="cell"><strong>Ask</strong> yourself one open question, or a short summary and a question.</li>
+    <li class="cell"><strong>Compare</strong> with the examples, revealed one at a time.</li>
+  </ol>
+
+  <ul class="group browse">
+    <li>
+      <a class="row" href="themes/">
+        <span class="title">Choose a scenario by theme</span>
+        <span class="detail">{allScenarios.length}</span>
+        <Chevron />
+      </a>
+    </li>
+  </ul>
+</Base>
+
+<style>
+  .intro {
+    margin: 0 0 20px;
+    color: var(--label-2);
+  }
+
+  .steps {
+    padding: 0;
+  }
+
+  .browse {
+    margin-top: 28px;
+  }
+</style>

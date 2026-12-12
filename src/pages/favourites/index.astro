@@ -1,0 +1,75 @@
+---
+import Base from "../../layouts/Base.astro";
+import { allScenarios } from "../../lib/scenarios";
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const lookup = Object.fromEntries(
+  allScenarios.map(({ theme, scenario }) => [scenario.id, { title: scenario.title, theme: theme.name }]),
+);
+---
+
+<Base title="Favourites" tab="favourites" large>
+  <ul class="group list" hidden></ul>
+  <div class="empty" hidden>
+    <p class="empty-title">No favourites yet</p>
+    <p>Tap the heart on a scenario to keep it here.</p>
+  </div>
+
+  <template class="row-template">
+    <li>
+      <a class="row">
+        <span class="title">
+          <span class="name"></span>
+          <span class="theme"></span>
+        </span>
+        <svg class="chevron" viewBox="0 0 8 13" aria-hidden="true"><path d="M1.5 1.5 6.5 6.5l-5 5"></path></svg>
+      </a>
+    </li>
+  </template>
+
+  <script is:inline define:vars={{ base, lookup }}>
+    (function () {
+      var ids = JSON.parse(localStorage.getItem("favourites") || "[]").filter(function (id) {
+        return lookup[id];
+      });
+      var list = document.querySelector(".list");
+      var template = document.querySelector(".row-template");
+      if (!ids.length) {
+        document.querySelector(".empty").hidden = false;
+        return;
+      }
+      ids.forEach(function (id) {
+        var row = template.content.cloneNode(true);
+        row.querySelector("a").href = base + "/practice/" + id + "/";
+        row.querySelector(".name").textContent = lookup[id].title;
+        row.querySelector(".theme").textContent = lookup[id].theme;
+        list.appendChild(row);
+      });
+      list.hidden = false;
+    })();
+  </script>
+</Base>
+
+<style>
+  .theme {
+    display: block;
+    font-size: 13px;
+    color: var(--label-2);
+  }
+
+  .empty {
+    margin-top: 80px;
+    text-align: center;
+    color: var(--label-2);
+  }
+
+  .empty p {
+    margin: 0 0 4px;
+  }
+
+  .empty-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--label);
+  }
+</style>

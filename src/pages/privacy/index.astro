@@ -1,0 +1,30 @@
+---
+import Base from "../../layouts/Base.astro";
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+---
+
+<Base title="Privacy policy" tab="settings" back={`${base}/settings/`}>
+  <h1 class="page-title">Privacy policy</h1>
+
+  <div class="group prose">
+    <p>This app has no accounts, cookies, analytics or tracking. It does not send your data anywhere.</p>
+  </div>
+
+  <h2 class="section-header">What is stored on your device</h2>
+  <div class="group prose">
+    <ul>
+      <li>Your appearance choice (Automatic, Light, Dark or Night).</li>
+      <li>Your favourite scenarios.</li>
+      <li>Whether you have seen the disclaimer and install guide, for this visit or for good if you ticked “Don’t show again”.</li>
+      <li>Whether you entered a PIN, until you close the app or tab.</li>
+      <li>A copy of the app’s pages, so it works offline.</li>
+    </ul>
+    <p>This data stays in your browser on this device. Nobody else can see it, including us.</p>
+  </div>
+
+  <h2 class="section-header">Removing your data</h2>
+  <div class="group prose">
+    <p>Clear this site’s data in your browser settings, or uninstall the app. Everything above is deleted.</p>
+  </div>
+</Base>

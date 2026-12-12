@@ -1,0 +1,112 @@
+---
+import TabBar from "../components/TabBar.astro";
+import Disclaimer from "../components/Disclaimer.astro";
+import PinLock from "../components/PinLock.astro";
+import InstallGuide from "../components/InstallGuide.astro";
+import "../styles/app.css";
+
+export type Tab = "practice" | "themes" | "favourites" | "settings";
+
+interface Props {
+  title: string;
+  tab: Tab;
+  large?: boolean;
+  showDisclaimer?: boolean;
+  back?: string;
+}
+
+const { title, tab, large = false, back, showDisclaimer = true } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const prod = import.meta.env.PROD;
+---
+
+<!doctype html>
+<html lang="en" data-mode="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title} · Learn, Grow & Coach</title>
+    <meta name="description" content="Practice asking coaching questions." />
+    <meta name="theme-color" content="#f2f2f7" />
+    <link rel="icon" href={`${base}/icon.svg`} type="image/svg+xml" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Coach" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <link rel="manifest" href={`${base}/manifest.webmanifest`} />
+    <link rel="icon" href={`${base}/icon-192.png`} type="image/png" />
+    <link rel="apple-touch-icon" href={`${base}/apple-touch-icon.png`} />
+    <script is:inline>
+      (function () {
+        var colors = { light: "#f2f2f7", dark: "#000000", night: "#0d0a07" };
+        var query = window.matchMedia("(prefers-color-scheme: dark)");
+        function apply() {
+          var stored = localStorage.getItem("mode") || "auto";
+          var mode = stored === "auto" ? (query.matches ? "dark" : "light") : stored;
+          document.documentElement.dataset.mode = mode;
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", colors[mode]);
+        }
+        window.applyMode = apply;
+        if (!sessionStorage.getItem("unlocked")) document.documentElement.dataset.locked = "";
+        window.introSteps = [];
+        window.runIntro = function () {
+          var index = 0;
+          (function next() {
+            var step = window.introSteps[index++];
+            if (step) step(next);
+          })();
+        };
+        window.shouldShow = function (key) {
+          return !localStorage.getItem(key + "Hidden") && !sessionStorage.getItem(key + "Seen");
+        };
+        window.markSeen = function (key, forever) {
+          sessionStorage.setItem(key + "Seen", "1");
+          if (forever) localStorage.setItem(key + "Hidden", "1");
+        };
+        apply();
+        query.addEventListener("change", apply);
+      })();
+    </script>
+  </head>
+  <body>
+    <header class:list={["nav-bar", { large }]}>
+      {
+        back && (
+          <a class="nav-back" href={back}>
+            <svg viewBox="0 0 12 20" aria-hidden="true"><path d="M10 2 2 10l8 8" /></svg>
+            <span>Back</span>
+          </a>
+        )
+      }
+      <a class="wordmark" href={`${base}/`}>
+        <img src={`${base}/icon.svg`} alt="" />
+        <span>
+          Learn, Grow <span class="amp">&amp;</span> Coach
+        </span>
+      </a>
+      <div class="nav-right"><slot name="nav-right" /></div>
+    </header>
+    <main class="screen">
+      {large && <h1 class="large-title">{title}</h1>}
+      <slot />
+    </main>
+    <TabBar active={tab} />
+    {showDisclaimer && <Disclaimer />}
+    {showDisclaimer && <InstallGuide />}
+    <PinLock />
+    <script is:inline define:vars={{ base, prod }}>
+      document.addEventListener("click", function (event) {
+        var el = event.target.closest("[data-random]");
+        if (!el) return;
+        var ids = JSON.parse(el.dataset.random);
+        var id = ids[Math.floor(Math.random() * ids.length)];
+        location.href = base + "/practice/" + id + "/";
+      });
+      if (sessionStorage.getItem("unlocked")) window.runIntro();
+      if (prod && "serviceWorker" in navigator) {
+        navigator.serviceWorker.register(base + "/sw.js");
+      }
+    </script>
+  </body>
+</html>

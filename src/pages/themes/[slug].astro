@@ -1,0 +1,42 @@
+---
+import Base from "../../layouts/Base.astro";
+import Chevron from "../../components/Chevron.astro";
+import { themes, idsByTheme, type Theme } from "../../lib/scenarios";
+
+export function getStaticPaths() {
+  return themes.map((theme) => ({ params: { slug: theme.slug }, props: { theme } }));
+}
+
+interface Props {
+  theme: Theme;
+}
+
+const { theme } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+---
+
+<Base title={theme.name} tab="themes" back={`${base}/themes/`}>
+  <h1 class="page-title">{theme.name}</h1>
+
+  <ul class="group">
+    <li>
+      <button class="row action" data-random={JSON.stringify(idsByTheme[theme.slug])}>
+        <span class="title">Random from this theme</span>
+      </button>
+    </li>
+  </ul>
+
+  <h2 class="section-header">{theme.scenarios.length} scenarios</h2>
+  <ul class="group">
+    {
+      theme.scenarios.map((scenario) => (
+        <li>
+          <a class="row" href={`${base}/practice/${scenario.id}/`}>
+            <span class="title">{scenario.title}</span>
+            <Chevron />
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</Base>

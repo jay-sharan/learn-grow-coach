@@ -1,0 +1,102 @@
+---
+import Base from "../../layouts/Base.astro";
+import Chevron from "../../components/Chevron.astro";
+
+const modes = [
+  { value: "auto", label: "Automatic", note: "Follows your device" },
+  { value: "light", label: "Light" },
+  { value: "dark", label: "Dark" },
+  { value: "night", label: "Night", note: "Dim, warm colours for late reading" },
+];
+---
+
+<Base title="Settings" tab="settings" large>
+  <h2 class="section-header">Appearance</h2>
+  <ul class="group" role="radiogroup" aria-label="Appearance">
+    {
+      modes.map((mode) => (
+        <li>
+          <button class="row mode" role="radio" aria-checked="false" data-mode={mode.value}>
+            <span class="title">
+              {mode.label}
+              {mode.note && <span class="note">{mode.note}</span>}
+            </span>
+            <svg class="check" viewBox="0 0 16 13" aria-hidden="true">
+              <path d="M1.5 7 6 11.5 14.5 1.5" />
+            </svg>
+          </button>
+        </li>
+      ))
+    }
+  </ul>
+  <p class="section-footer">Night mode lowers brightness and blue light.</p>
+
+  <h2 class="section-header">App</h2>
+  <ul class="group">
+    <li>
+      <button class="row action" onclick="window.showInstallGuide()">
+        <span class="title">Install the app</span>
+      </button>
+    </li>
+  </ul>
+
+  <h2 class="section-header">About</h2>
+  <ul class="group">
+    <li>
+      <a class="row" href="../disclaimer/">
+        <span class="title">Disclaimer</span>
+        <Chevron />
+      </a>
+    </li>
+    <li>
+      <a class="row" href="../privacy/">
+        <span class="title">Privacy policy</span>
+        <Chevron />
+      </a>
+    </li>
+  </ul>
+
+  <script is:inline>
+    (function () {
+      var rows = document.querySelectorAll(".mode");
+      function sync() {
+        var current = localStorage.getItem("mode") || "auto";
+        rows.forEach(function (row) {
+          row.setAttribute("aria-checked", String(row.dataset.mode === current));
+        });
+      }
+      rows.forEach(function (row) {
+        row.addEventListener("click", function () {
+          localStorage.setItem("mode", row.dataset.mode);
+          window.applyMode();
+          sync();
+        });
+      });
+      sync();
+    })();
+  </script>
+</Base>
+
+<style>
+  .note {
+    display: block;
+    font-size: 13px;
+    color: var(--label-2);
+  }
+
+  .check {
+    flex: none;
+    width: 16px;
+    height: 13px;
+    fill: none;
+    stroke: var(--tint);
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    visibility: hidden;
+  }
+
+  [aria-checked="true"] .check {
+    visibility: visible;
+  }
+</style>

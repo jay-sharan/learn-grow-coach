@@ -1,0 +1,185 @@
+---
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const hashes = [
+  "ee89dd4389ec59254681dfe5cd7373c5cb82a12d8e75cc0268f433bc8cbdbd45",
+  "70ffd65535029fde0858537d8e3baac3eae41c38fefc26edf892c4cd0f26dd19",
+  "bf46673f1e0f6ca035e761f8c4ea6c234fd754fbb2cabf81ee564b669350376d",
+  "2d5cd4cf3a8eee9e094e974fea009d1b80edebd0e78f3f7d5ecd5b27f2f47aa2",
+  "ac4f7cd23c568628ecfcb321209f28dd6885667fd4b18cc630a6a8b7bec37501",
+];
+const keys = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "", "0", "delete"];
+---
+
+<div class="lock" role="dialog" aria-modal="true" aria-labelledby="lock-title" hidden>
+  <img class="lock-icon" src={`${base}/icon.svg`} alt="" />
+  <h2 id="lock-title">Enter PIN</h2>
+  <div class="pin-dots" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+  </div>
+  <p class="pin-error" aria-live="polite"></p>
+  <div class="keypad">
+    {
+      keys.map((key) =>
+        key === "" ? (
+          <span />
+        ) : key === "delete" ? (
+          <button class="key delete" data-key="delete" aria-label="Delete">
+            Delete
+          </button>
+        ) : (
+          <button class="key" data-key={key}>
+            {key}
+          </button>
+        ),
+      )
+    }
+  </div>
+</div>
+
+<script is:inline src={`${base}/sha256.js`}></script>
+<script is:inline define:vars={{ hashes }}>
+  (function () {
+    var lock = document.querySelector(".lock");
+    if (sessionStorage.getItem("unlocked")) return;
+    var dots = lock.querySelectorAll(".pin-dots span");
+    var error = lock.querySelector(".pin-error");
+    var entry = "";
+    lock.hidden = false;
+
+    function render() {
+      dots.forEach(function (dot, i) {
+        dot.classList.toggle("on", i < entry.length);
+      });
+    }
+
+    function press(key) {
+      if (key === "delete") {
+        entry = entry.slice(0, -1);
+        render();
+        return;
+      }
+      if (entry.length >= 4) return;
+      entry += key;
+      error.textContent = "";
+      render();
+      if (entry.length < 4) return;
+      if (hashes.indexOf(window.sha256("learn-grow-coach:" + entry)) !== -1) {
+        sessionStorage.setItem("unlocked", "1");
+        delete document.documentElement.dataset.locked;
+        lock.hidden = true;
+        window.runIntro();
+        return;
+      }
+      lock.classList.add("shake");
+      error.textContent = "Wrong PIN. Try again.";
+      setTimeout(function () {
+        lock.classList.remove("shake");
+        entry = "";
+        render();
+      }, 400);
+    }
+
+    lock.addEventListener("click", function (event) {
+      var button = event.target.closest("[data-key]");
+      if (button) press(button.dataset.key);
+    });
+    document.addEventListener("keydown", function (event) {
+      if (lock.hidden) return;
+      if (/^[0-9]$/.test(event.key)) press(event.key);
+      if (event.key === "Backspace") press("delete");
+    });
+  })();
+</script>
+
+<style>
+  .lock {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: env(safe-area-inset-top) 24px env(safe-area-inset-bottom);
+    background: var(--bg);
+    visibility: visible;
+  }
+
+  .lock-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 13px;
+  }
+
+  h2 {
+    margin: 16px 0 20px;
+    font-size: 20px;
+    font-weight: 600;
+  }
+
+  .pin-dots {
+    display: flex;
+    gap: 22px;
+  }
+
+  .pin-dots span {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    border: 1.5px solid var(--label);
+  }
+
+  .pin-dots span.on {
+    background: var(--label);
+  }
+
+  .shake .pin-dots {
+    animation: shake 0.4s;
+  }
+
+  .pin-error {
+    min-height: 20px;
+    margin: 12px 0 20px;
+    font-size: 14px;
+    color: #ff3b30;
+  }
+
+  .keypad {
+    display: grid;
+    grid-template-columns: repeat(3, 76px);
+    gap: 16px 24px;
+  }
+
+  .key {
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    font: inherit;
+    font-size: 32px;
+    font-weight: 400;
+    color: var(--label);
+    background: var(--fill);
+    border: 0;
+    cursor: pointer;
+  }
+
+  .key:active {
+    background: var(--pressed);
+  }
+
+  .key.delete {
+    font-size: 16px;
+    background: none;
+  }
+
+  @keyframes shake {
+    20%,
+    60% {
+      transform: translateX(-10px);
+    }
+    40%,
+    80% {
+      transform: translateX(10px);
+    }
+  }
+</style>
